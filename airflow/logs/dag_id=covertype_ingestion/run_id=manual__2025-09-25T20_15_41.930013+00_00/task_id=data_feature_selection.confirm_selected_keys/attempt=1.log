@@ -1,0 +1,18 @@
+[2025-09-25T20:22:44.839+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-25T20:22:44.858+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.confirm_selected_keys manual__2025-09-25T20:15:41.930013+00:00 [queued]>
+[2025-09-25T20:22:44.869+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.confirm_selected_keys manual__2025-09-25T20:15:41.930013+00:00 [queued]>
+[2025-09-25T20:22:44.869+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-25T20:22:44.902+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_feature_selection.confirm_selected_keys> on 2025-09-25 20:15:41.930013+00:00
+[2025-09-25T20:22:44.919+0000] {standard_task_runner.py:64} INFO - Started process 168170 to run task
+[2025-09-25T20:22:44.926+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_feature_selection.confirm_selected_keys', 'manual__2025-09-25T20:15:41.930013+00:00', '--job-id', '546', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmppar_jas4']
+[2025-09-25T20:22:44.927+0000] {standard_task_runner.py:91} INFO - Job 546: Subtask data_feature_selection.confirm_selected_keys
+[2025-09-25T20:22:44.986+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_feature_selection.confirm_selected_keys manual__2025-09-25T20:15:41.930013+00:00 [running]> on host Mlops
+[2025-09-25T20:22:45.113+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_feature_selection.confirm_selected_keys' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T20:15:41.930013+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T20:15:41.930013+00:00'
+[2025-09-25T20:22:45.114+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-25T20:22:45.119+0000] {logging_mixin.py:188} INFO - 🔑 Confirmed selected feature keys in RedisFeatureSelection: ['DataSelected_val', 'DataSelected_train', 'DataSelected_test']
+[2025-09-25T20:22:45.121+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-09-25T20:22:45.121+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-25T20:22:45.128+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_feature_selection.confirm_selected_keys, run_id=manual__2025-09-25T20:15:41.930013+00:00, execution_date=20250925T201541, start_date=20250925T202244, end_date=20250925T202245
+[2025-09-25T20:22:45.182+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-25T20:22:45.203+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T20:22:45.218+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

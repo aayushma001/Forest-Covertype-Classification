@@ -1,0 +1,65 @@
+[2025-09-21T14:55:43.083+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-21T14:55:43.107+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-21T14:46:00.750620+00:00 [queued]>
+[2025-09-21T14:55:43.118+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-21T14:46:00.750620+00:00 [queued]>
+[2025-09-21T14:55:43.119+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-21T14:55:43.150+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_feature_selection.feature_selection_train> on 2025-09-21 14:46:00.750620+00:00
+[2025-09-21T14:55:43.166+0000] {standard_task_runner.py:64} INFO - Started process 207904 to run task
+[2025-09-21T14:55:43.170+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_feature_selection.feature_selection_train', 'manual__2025-09-21T14:46:00.750620+00:00', '--job-id', '293', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmp3bx2_ar6']
+[2025-09-21T14:55:43.171+0000] {standard_task_runner.py:91} INFO - Job 293: Subtask data_feature_selection.feature_selection_train
+[2025-09-21T14:55:43.245+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-21T14:46:00.750620+00:00 [running]> on host Mlops
+[2025-09-21T14:55:43.593+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_feature_selection.feature_selection_train' AIRFLOW_CTX_EXECUTION_DATE='2025-09-21T14:46:00.750620+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-21T14:46:00.750620+00:00'
+[2025-09-21T14:55:43.594+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-21T14:55:43.760+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-21T14:55:43.761+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/connection.py", line 385, in connect_check_health
+    sock = self.retry.call_with_retry(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/retry.py", line 87, in call_with_retry
+    return do()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/connection.py", line 386, in <lambda>
+    lambda: self._connect(), lambda error: self.disconnect(error)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/connection.py", line 761, in _connect
+    for res in socket.getaddrinfo(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/socket.py", line 930, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/home/covertype/Covertype/airflow/dags/FeatureSelection.py", line 67, in store_selected_features
+    df_selected = feature_selection(split)
+  File "/home/covertype/Covertype/airflow/dags/FeatureSelection.py", line 31, in feature_selection
+    df = load_engineered_data(split)
+  File "/home/covertype/Covertype/airflow/dags/FeatureSelection.py", line 17, in load_engineered_data
+    data_bytes = redis_conn.get(f"DataEngineered_{split}")
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/commands/core.py", line 1829, in get
+    return self.execute_command("GET", name, keys=[name])
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/client.py", line 624, in execute_command
+    return self._execute_command(*args, **options)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/client.py", line 630, in _execute_command
+    conn = self.connection or pool.get_connection()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/utils.py", line 188, in wrapper
+    return func(*args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/connection.py", line 1530, in get_connection
+    connection.connect()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/connection.py", line 379, in connect
+    self.connect_check_health(check_health=True)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/redis/connection.py", line 391, in connect_check_health
+    raise ConnectionError(self._error_message(e))
+redis.exceptions.ConnectionError: Error -3 connecting to RedisFeatureEngineering:6379. Temporary failure in name resolution.
+[2025-09-21T14:55:43.782+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=Covertype_Ingestion, task_id=data_feature_selection.feature_selection_train, run_id=manual__2025-09-21T14:46:00.750620+00:00, execution_date=20250921T144600, start_date=20250921T145543, end_date=20250921T145543
+[2025-09-21T14:55:43.813+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 293 for task data_feature_selection.feature_selection_train (Error -3 connecting to RedisFeatureEngineering:6379. Temporary failure in name resolution.; 207904)
+[2025-09-21T14:55:43.829+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-09-21T14:55:43.856+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-21T14:55:43.879+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

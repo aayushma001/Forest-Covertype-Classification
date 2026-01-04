@@ -1,0 +1,245 @@
+[2025-09-24T17:53:10.790+0000] {processor.py:161} INFO - Started process (PID=68978) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:53:10.793+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T17:53:10.799+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:53:10.798+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:53:10.820+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:53:10.864+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:53:10.864+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T17:53:10.884+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:53:10.883+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T17:53:10.919+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.140 seconds
+[2025-09-24T17:54:25.886+0000] {processor.py:161} INFO - Started process (PID=69398) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:54:25.892+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T17:54:25.893+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:54:25.892+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:54:25.906+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:54:25.952+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:54:25.952+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T17:54:25.966+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:54:25.966+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T17:54:25.995+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.123 seconds
+[2025-09-24T17:56:06.293+0000] {processor.py:161} INFO - Started process (PID=69911) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:56:06.297+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T17:56:06.301+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:56:06.299+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:56:06.345+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:56:06.412+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:56:06.412+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T17:56:06.439+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:56:06.439+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T17:56:06.574+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.301 seconds
+[2025-09-24T17:57:42.848+0000] {processor.py:161} INFO - Started process (PID=70412) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:57:42.852+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T17:57:42.853+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:57:42.852+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:57:42.862+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:57:42.886+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:57:42.886+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T17:57:42.896+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:57:42.896+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T17:57:42.921+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.080 seconds
+[2025-09-24T17:59:02.039+0000] {processor.py:161} INFO - Started process (PID=70819) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:59:02.047+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T17:59:02.051+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:59:02.050+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:59:02.090+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T17:59:02.175+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:59:02.174+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T17:59:02.204+0000] {logging_mixin.py:188} INFO - [2025-09-24T17:59:02.203+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T17:59:02.316+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.298 seconds
+[2025-09-24T18:00:36.523+0000] {processor.py:161} INFO - Started process (PID=71307) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:00:36.525+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:00:36.527+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:00:36.526+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:00:36.542+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:00:36.578+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:00:36.578+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:00:36.592+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:00:36.592+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:00:36.635+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.121 seconds
+[2025-09-24T18:02:01.136+0000] {processor.py:161} INFO - Started process (PID=71835) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:02:01.140+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:02:01.142+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:02:01.141+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:02:01.156+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:02:01.188+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:02:01.188+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:02:01.207+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:02:01.206+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:02:01.256+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.130 seconds
+[2025-09-24T18:03:32.661+0000] {processor.py:161} INFO - Started process (PID=72324) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:03:32.666+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:03:32.667+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:03:32.666+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:03:32.685+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:03:32.725+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:03:32.724+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:03:32.741+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:03:32.741+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:03:32.921+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.271 seconds
+[2025-09-24T18:05:03.088+0000] {processor.py:161} INFO - Started process (PID=72789) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:05:03.094+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:05:03.096+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:05:03.095+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:05:03.123+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:05:03.186+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:05:03.186+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:05:03.216+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:05:03.216+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:05:03.293+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.219 seconds
+[2025-09-24T18:06:48.608+0000] {processor.py:161} INFO - Started process (PID=73328) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:06:48.613+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:06:48.618+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:06:48.617+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:06:48.649+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:06:48.735+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:06:48.734+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:06:48.770+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:06:48.770+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:06:48.845+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.259 seconds
+[2025-09-24T18:08:33.097+0000] {processor.py:161} INFO - Started process (PID=73839) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:08:33.103+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:08:33.105+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:08:33.104+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:08:33.167+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:08:33.240+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:08:33.239+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:08:33.270+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:08:33.269+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:08:33.333+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.255 seconds
+[2025-09-24T18:10:10.490+0000] {processor.py:161} INFO - Started process (PID=74322) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:10:10.495+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:10:10.497+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:10:10.497+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:10:10.534+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:10:10.623+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:10:10.623+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:10:10.638+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:10:10.638+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:10:10.684+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.206 seconds
+[2025-09-24T18:11:39.559+0000] {processor.py:161} INFO - Started process (PID=74779) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:11:39.564+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:11:39.566+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:11:39.565+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:11:39.587+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:11:39.637+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:11:39.637+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:11:39.660+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:11:39.659+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:11:39.721+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.176 seconds
+[2025-09-24T18:13:24.527+0000] {processor.py:161} INFO - Started process (PID=75296) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:13:24.532+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:13:24.533+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:13:24.533+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:13:24.559+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:13:24.602+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:13:24.601+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:13:24.618+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:13:24.617+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:13:24.686+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.170 seconds
+[2025-09-24T18:15:18.159+0000] {processor.py:161} INFO - Started process (PID=75865) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:15:18.161+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:15:18.163+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:15:18.162+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:15:18.194+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:15:18.324+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:15:18.323+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:15:18.360+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:15:18.359+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:15:18.479+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.335 seconds
+[2025-09-24T18:16:56.518+0000] {processor.py:161} INFO - Started process (PID=76465) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:16:56.524+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:16:56.527+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:16:56.526+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:16:56.555+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:16:56.616+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:16:56.615+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:16:56.633+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:16:56.632+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:16:56.686+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.198 seconds
+[2025-09-24T18:18:25.340+0000] {processor.py:161} INFO - Started process (PID=76935) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:18:25.345+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:18:25.346+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:18:25.346+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:18:25.361+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:18:25.393+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:18:25.393+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:18:25.408+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:18:25.408+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:18:25.446+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.118 seconds
+[2025-09-24T18:19:50.661+0000] {processor.py:161} INFO - Started process (PID=77371) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:19:50.663+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:19:50.664+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:19:50.664+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:19:50.679+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:19:50.712+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:19:50.712+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:19:50.730+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:19:50.729+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:19:50.775+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.124 seconds
+[2025-09-24T18:21:21.439+0000] {processor.py:161} INFO - Started process (PID=77826) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:21:21.445+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:21:21.447+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:21:21.446+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:21:21.474+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:21:21.553+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:21:21.552+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:21:21.580+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:21:21.580+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:21:21.645+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.219 seconds
+[2025-09-24T18:22:57.966+0000] {processor.py:161} INFO - Started process (PID=78767) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:22:57.972+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:22:57.976+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:22:57.975+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:22:57.997+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:22:58.039+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:22:58.039+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:22:58.056+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:22:58.055+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:22:58.105+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.172 seconds
+[2025-09-24T18:24:46.575+0000] {processor.py:161} INFO - Started process (PID=79325) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:24:46.582+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:24:46.585+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:24:46.583+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:24:46.607+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:24:46.674+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:24:46.674+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:24:46.695+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:24:46.695+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:24:46.763+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.207 seconds
+[2025-09-24T18:26:36.509+0000] {processor.py:161} INFO - Started process (PID=79994) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:26:36.515+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:26:36.516+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:26:36.516+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:26:36.532+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:26:36.583+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:26:36.582+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:26:36.595+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:26:36.595+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:26:36.647+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.157 seconds
+[2025-09-24T18:28:00.612+0000] {processor.py:161} INFO - Started process (PID=80433) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:28:00.617+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:28:00.619+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:28:00.619+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:28:00.636+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:28:00.677+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:28:00.676+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:28:00.702+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:28:00.701+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:28:00.744+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.145 seconds
+[2025-09-24T18:29:25.030+0000] {processor.py:161} INFO - Started process (PID=80878) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:29:25.038+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:29:25.040+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:29:25.039+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:29:25.060+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:29:25.094+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:29:25.093+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:29:25.109+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:29:25.108+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:29:25.155+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.136 seconds
+[2025-09-24T18:30:53.656+0000] {processor.py:161} INFO - Started process (PID=81357) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:30:53.663+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:30:53.665+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:30:53.664+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:30:53.696+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:30:53.745+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:30:53.745+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:30:53.773+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:30:53.773+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:30:53.825+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.180 seconds
+[2025-09-24T18:32:32.368+0000] {processor.py:161} INFO - Started process (PID=82041) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:32:32.374+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:32:32.384+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:32:32.384+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:32:32.410+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:32:32.482+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:32:32.482+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:32:32.506+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:32:32.506+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:32:32.555+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.198 seconds
+[2025-09-24T18:34:05.115+0000] {processor.py:161} INFO - Started process (PID=82511) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:34:05.118+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:34:05.119+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:34:05.118+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:34:05.142+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:34:05.181+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:34:05.180+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:34:05.232+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:34:05.232+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:34:05.301+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.193 seconds
+[2025-09-24T18:35:32.555+0000] {processor.py:161} INFO - Started process (PID=82970) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:35:32.562+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:35:32.564+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:35:32.564+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:35:32.582+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:35:32.646+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:35:32.645+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:35:32.670+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:35:32.669+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:35:32.719+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.187 seconds
+[2025-09-24T18:47:29.856+0000] {processor.py:161} INFO - Started process (PID=86745) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:47:29.861+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:47:29.863+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:47:29.862+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:47:29.880+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:47:29.915+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:47:29.915+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:47:29.931+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:47:29.930+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:47:29.976+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.128 seconds
+[2025-09-24T18:49:03.929+0000] {processor.py:161} INFO - Started process (PID=87239) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:49:03.931+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:49:03.932+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:49:03.932+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:49:03.951+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:49:03.999+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:49:03.998+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:49:04.020+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:49:04.019+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:49:04.059+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.137 seconds
+[2025-09-24T18:50:49.403+0000] {processor.py:161} INFO - Started process (PID=87738) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:50:49.408+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:50:49.409+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:50:49.409+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:50:49.427+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:50:49.456+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:50:49.456+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:50:49.474+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:50:49.474+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:50:49.519+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.126 seconds
+[2025-09-24T18:52:21.699+0000] {processor.py:161} INFO - Started process (PID=88210) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:52:21.711+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:52:21.713+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:52:21.712+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:52:21.741+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:52:21.815+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:52:21.815+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:52:21.838+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:52:21.838+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:52:21.884+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.195 seconds
+[2025-09-24T18:53:41.319+0000] {processor.py:161} INFO - Started process (PID=88623) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:53:41.323+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:53:41.324+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:53:41.323+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:53:41.336+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:53:41.357+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:53:41.357+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:53:41.367+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:53:41.366+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:53:41.393+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.081 seconds
+[2025-09-24T18:59:43.686+0000] {processor.py:161} INFO - Started process (PID=91895) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:59:43.688+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T18:59:43.689+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:59:43.689+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:59:43.817+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T18:59:44.115+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:59:44.115+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T18:59:44.212+0000] {logging_mixin.py:188} INFO - [2025-09-24T18:59:44.212+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T18:59:44.571+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.972 seconds
+[2025-09-24T19:04:59.226+0000] {processor.py:161} INFO - Started process (PID=93050) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T19:04:59.276+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-24T19:04:59.282+0000] {logging_mixin.py:188} INFO - [2025-09-24T19:04:59.280+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T19:04:59.310+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py
+[2025-09-24T19:04:59.450+0000] {logging_mixin.py:188} INFO - [2025-09-24T19:04:59.450+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-24T19:04:59.535+0000] {logging_mixin.py:188} INFO - [2025-09-24T19:04:59.534+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-24T19:04:59.768+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_complex.py took 0.559 seconds

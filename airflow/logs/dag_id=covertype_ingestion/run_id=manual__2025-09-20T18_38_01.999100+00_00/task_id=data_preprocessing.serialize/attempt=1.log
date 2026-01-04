@@ -1,0 +1,40 @@
+[2025-09-20T18:41:23.657+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-20T18:41:23.674+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.serialize manual__2025-09-20T18:38:01.999100+00:00 [queued]>
+[2025-09-20T18:41:23.681+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.serialize manual__2025-09-20T18:38:01.999100+00:00 [queued]>
+[2025-09-20T18:41:23.682+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-20T18:41:23.706+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_preprocessing.serialize> on 2025-09-20 18:38:01.999100+00:00
+[2025-09-20T18:41:23.717+0000] {standard_task_runner.py:64} INFO - Started process 49716 to run task
+[2025-09-20T18:41:23.723+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_preprocessing.serialize', 'manual__2025-09-20T18:38:01.999100+00:00', '--job-id', '207', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpi31mlclx']
+[2025-09-20T18:41:23.725+0000] {standard_task_runner.py:91} INFO - Job 207: Subtask data_preprocessing.serialize
+[2025-09-20T18:41:23.781+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_preprocessing.serialize manual__2025-09-20T18:38:01.999100+00:00 [running]> on host Mlops
+[2025-09-20T18:41:23.874+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_preprocessing.serialize' AIRFLOW_CTX_EXECUTION_DATE='2025-09-20T18:38:01.999100+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-20T18:38:01.999100+00:00'
+[2025-09-20T18:41:23.876+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-20T18:41:23.887+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-20T18:41:23.888+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/home/covertype/Covertype/airflow/dags/DataPreprocessing.py", line 85, in step2_serialize
+    df = pd.read_json(raw_json)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/pandas/io/json/_json.py", line 760, in read_json
+    json_reader = JsonReader(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/pandas/io/json/_json.py", line 861, in __init__
+    data = self._get_data_from_filepath(filepath_or_buffer)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/pandas/io/json/_json.py", line 901, in _get_data_from_filepath
+    self.handles = get_handle(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/pandas/io/common.py", line 903, in get_handle
+    raise TypeError(
+TypeError: Expected file path name or file-like object, got <class 'bytes'> type
+[2025-09-20T18:41:23.902+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=Covertype_Ingestion, task_id=data_preprocessing.serialize, run_id=manual__2025-09-20T18:38:01.999100+00:00, execution_date=20250920T183801, start_date=20250920T184123, end_date=20250920T184123
+[2025-09-20T18:41:23.926+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 207 for task data_preprocessing.serialize (Expected file path name or file-like object, got <class 'bytes'> type; 49716)
+[2025-09-20T18:41:23.967+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-09-20T18:41:23.983+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-20T18:41:23.999+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

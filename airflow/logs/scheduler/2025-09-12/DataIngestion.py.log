@@ -1,0 +1,14 @@
+[2025-09-12T07:59:38.739+0000] {processor.py:161} INFO - Started process (PID=6531) to work on /home/covertype/Covertype/airflow/dags/DataIngestion.py
+[2025-09-12T07:59:38.740+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataIngestion.py for tasks to queue
+[2025-09-12T07:59:38.742+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:38.742+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataIngestion.py
+[2025-09-12T07:59:39.792+0000] {processor.py:840} INFO - DAG(s) 'Covertype_Ingestion' retrieved from /home/covertype/Covertype/airflow/dags/DataIngestion.py
+[2025-09-12T07:59:39.812+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:39.812+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-12T07:59:39.833+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:39.833+0000] {dag.py:3947} INFO - Setting next_dagrun for Covertype_Ingestion to None, run_after=None
+[2025-09-12T07:59:39.872+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataIngestion.py took 1.139 seconds
+[2025-09-12T09:23:40.678+0000] {processor.py:161} INFO - Started process (PID=12530) to work on /home/covertype/Covertype/airflow/dags/DataIngestion.py
+[2025-09-12T09:23:40.681+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataIngestion.py for tasks to queue
+[2025-09-12T09:23:40.682+0000] {logging_mixin.py:188} INFO - [2025-09-12T09:23:40.681+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataIngestion.py
+[2025-09-12T09:23:41.752+0000] {processor.py:840} INFO - DAG(s) 'Covertype_Ingestion' retrieved from /home/covertype/Covertype/airflow/dags/DataIngestion.py
+[2025-09-12T09:23:41.783+0000] {logging_mixin.py:188} INFO - [2025-09-12T09:23:41.782+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-12T09:23:41.818+0000] {logging_mixin.py:188} INFO - [2025-09-12T09:23:41.818+0000] {dag.py:3947} INFO - Setting next_dagrun for Covertype_Ingestion to None, run_after=None
+[2025-09-12T09:23:41.872+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataIngestion.py took 1.201 seconds

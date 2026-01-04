@@ -1,0 +1,23 @@
+[2025-09-28T08:26:48.889+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-28T08:26:48.907+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-28T08:21:21.853574+00:00 [queued]>
+[2025-09-28T08:26:48.915+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-28T08:21:21.853574+00:00 [queued]>
+[2025-09-28T08:26:48.915+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-28T08:26:48.944+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_preprocessing.preprocess> on 2025-09-28 08:21:21.853574+00:00
+[2025-09-28T08:26:48.958+0000] {standard_task_runner.py:64} INFO - Started process 77116 to run task
+[2025-09-28T08:26:48.966+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_preprocessing.preprocess', 'manual__2025-09-28T08:21:21.853574+00:00', '--job-id', '705', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmp42grcak1']
+[2025-09-28T08:26:48.967+0000] {standard_task_runner.py:91} INFO - Job 705: Subtask data_preprocessing.preprocess
+[2025-09-28T08:26:49.020+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-28T08:21:21.853574+00:00 [running]> on host Mlops
+[2025-09-28T08:26:49.123+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_preprocessing.preprocess' AIRFLOW_CTX_EXECUTION_DATE='2025-09-28T08:21:21.853574+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-28T08:21:21.853574+00:00'
+[2025-09-28T08:26:49.124+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-28T08:26:49.125+0000] {logging_mixin.py:188} INFO -  Connecting to MySQL...
+[2025-09-28T08:26:49.136+0000] {logging_mixin.py:188} INFO - MySQL engine created, querying now...
+[2025-09-28T08:26:49.215+0000] {logging_mixin.py:188} INFO -  Data extracted: (1000, 56)
+[2025-09-28T08:26:49.231+0000] {logging_mixin.py:188} INFO - Data cleaned (duplicates removed, missing Cover_Type dropped, numeric imputed).
+[2025-09-28T08:26:49.242+0000] {logging_mixin.py:188} INFO - Data split into train/val/test sets.
+[2025-09-28T08:26:49.265+0000] {logging_mixin.py:188} INFO - All splits stored in Redis in PyArrow format
+[2025-09-28T08:26:49.266+0000] {python.py:237} INFO - Done. Returned value was: done
+[2025-09-28T08:26:49.267+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-28T08:26:49.285+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_preprocessing.preprocess, run_id=manual__2025-09-28T08:21:21.853574+00:00, execution_date=20250928T082121, start_date=20250928T082648, end_date=20250928T082649
+[2025-09-28T08:26:49.347+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-28T08:26:49.382+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-28T08:26:49.394+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

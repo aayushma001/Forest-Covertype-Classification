@@ -1,0 +1,34 @@
+[2025-09-06T05:25:50.271+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-06T05:25:50.299+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covtype_DataIngestion.load_staging scheduled__2025-09-05T00:00:00+00:00 [queued]>
+[2025-09-06T05:25:50.305+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covtype_DataIngestion.load_staging scheduled__2025-09-05T00:00:00+00:00 [queued]>
+[2025-09-06T05:25:50.306+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-09-06T05:25:50.360+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): load_staging> on 2025-09-05 00:00:00+00:00
+[2025-09-06T05:25:50.369+0000] {standard_task_runner.py:64} INFO - Started process 72882 to run task
+[2025-09-06T05:25:50.373+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covtype_DataIngestion', 'load_staging', 'scheduled__2025-09-05T00:00:00+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpu12ewgrd']
+[2025-09-06T05:25:50.375+0000] {standard_task_runner.py:91} INFO - Job 7: Subtask load_staging
+[2025-09-06T05:25:50.436+0000] {task_command.py:426} INFO - Running <TaskInstance: Covtype_DataIngestion.load_staging scheduled__2025-09-05T00:00:00+00:00 [running]> on host Mlops
+[2025-09-06T05:25:50.531+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='Aayushma.Katuwal@mail.bcu.ac.uk' AIRFLOW_CTX_DAG_OWNER='AAYUSHMA' AIRFLOW_CTX_DAG_ID='Covtype_DataIngestion' AIRFLOW_CTX_TASK_ID='load_staging' AIRFLOW_CTX_EXECUTION_DATE='2025-09-05T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-05T00:00:00+00:00'
+[2025-09-06T05:25:50.533+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-06T05:25:50.534+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-09-06T05:25:50.535+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', '\n        mysql -uairflow -pairflow123 covtype_db -e "\n        DROP TABLE IF EXISTS covtype_staging;\n        CREATE TABLE covtype_staging (\n            elevation INT,\n            aspect INT,\n            slope INT,\n            horizontal_distance_to_hydrology INT,\n            vertical_distance_to_hydrology INT,\n            horizontal_distance_to_roadways INT,\n            hillshade_9am INT,\n            hillshade_noon INT,\n            hillshade_3pm INT,\n            horizontal_distance_to_fire_points INT,\n            wilderness_area1 TINYINT,\n            wilderness_area2 TINYINT,\n            wilderness_area3 TINYINT,\n            wilderness_area4 TINYINT,\n            soil_type1 TINYINT,\n            soil_type2 TINYINT,\n            soil_type3 TINYINT,\n            soil_type4 TINYINT,\n            soil_type5 TINYINT,\n            soil_type6 TINYINT,\n            soil_type7 TINYINT,\n            soil_type8 TINYINT,\n            soil_type9 TINYINT,\n            soil_type10 TINYINT,\n            soil_type11 TINYINT,\n            soil_type12 TINYINT,\n            soil_type13 TINYINT,\n            soil_type14 TINYINT,\n            soil_type15 TINYINT,\n            soil_type16 TINYINT,\n            soil_type17 TINYINT,\n            soil_type18 TINYINT,\n            soil_type19 TINYINT,\n            soil_type20 TINYINT,\n            soil_type21 TINYINT,\n            soil_type22 TINYINT,\n            soil_type23 TINYINT,\n            soil_type24 TINYINT,\n            soil_type25 TINYINT,\n            soil_type26 TINYINT,\n            soil_type27 TINYINT,\n            soil_type28 TINYINT,\n            soil_type29 TINYINT,\n            soil_type30 TINYINT,\n            soil_type31 TINYINT,\n            soil_type32 TINYINT,\n            soil_type33 TINYINT,\n            soil_type34 TINYINT,\n            soil_type35 TINYINT,\n            soil_type36 TINYINT,\n            soil_type37 TINYINT,\n            soil_type38 TINYINT,\n            soil_type39 TINYINT,\n            soil_type40 TINYINT,\n            cover_type INT\n        );\n        LOAD DATA INFILE \'~/home/covertype/Covertype/airflow/dags/Dataset/covtype.csv\'\n        INTO TABLE covtype_staging\n        FIELDS TERMINATED BY \',\'\n        LINES TERMINATED BY \'\\n\';\n        "\n        ']
+[2025-09-06T05:25:50.555+0000] {subprocess.py:86} INFO - Output:
+[2025-09-06T05:25:50.586+0000] {subprocess.py:93} INFO - mysql: [Warning] Using a password on the command line interface can be insecure.
+[2025-09-06T05:25:50.590+0000] {subprocess.py:93} INFO - ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+[2025-09-06T05:25:50.592+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2025-09-06T05:25:50.593+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-06T05:25:50.606+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-09-06T05:25:50.615+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=Covtype_DataIngestion, task_id=load_staging, run_id=scheduled__2025-09-05T00:00:00+00:00, execution_date=20250905T000000, start_date=20250906T052550, end_date=20250906T052550
+[2025-09-06T05:25:50.645+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 7 for task load_staging (Bash command failed. The command returned a non-zero exit code 1.; 72882)
+[2025-09-06T05:25:50.690+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-09-06T05:25:50.734+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-06T05:25:50.735+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

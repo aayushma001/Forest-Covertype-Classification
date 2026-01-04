@@ -1,0 +1,7 @@
+[2025-09-12T08:00:17.528+0000] {processor.py:161} INFO - Started process (PID=6584) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-09-12T08:00:17.529+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_params_trigger_ui.py for tasks to queue
+[2025-09-12T08:00:17.531+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:17.530+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-09-12T08:00:17.543+0000] {processor.py:840} INFO - DAG(s) 'example_params_trigger_ui' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_params_trigger_ui.py
+[2025-09-12T08:00:17.591+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:17.591+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-12T08:00:17.604+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:17.604+0000] {dag.py:3947} INFO - Setting next_dagrun for example_params_trigger_ui to None, run_after=None
+[2025-09-12T08:00:17.644+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_params_trigger_ui.py took 0.124 seconds

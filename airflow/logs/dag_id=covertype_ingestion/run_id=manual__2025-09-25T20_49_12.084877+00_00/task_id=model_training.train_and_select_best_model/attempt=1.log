@@ -1,0 +1,48 @@
+[2025-09-25T21:01:32.859+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-25T21:01:32.898+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T20:49:12.084877+00:00 [queued]>
+[2025-09-25T21:01:32.905+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T20:49:12.084877+00:00 [queued]>
+[2025-09-25T21:01:32.906+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-25T21:01:32.953+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): model_training.train_and_select_best_model> on 2025-09-25 20:49:12.084877+00:00
+[2025-09-25T21:01:33.021+0000] {standard_task_runner.py:64} INFO - Started process 181257 to run task
+[2025-09-25T21:01:33.027+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'model_training.train_and_select_best_model', 'manual__2025-09-25T20:49:12.084877+00:00', '--job-id', '564', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpnlo6hz0k']
+[2025-09-25T21:01:33.028+0000] {standard_task_runner.py:91} INFO - Job 564: Subtask model_training.train_and_select_best_model
+[2025-09-25T21:01:33.150+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T20:49:12.084877+00:00 [running]> on host Mlops
+[2025-09-25T21:01:33.309+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='model_training.train_and_select_best_model' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T20:49:12.084877+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T20:49:12.084877+00:00'
+[2025-09-25T21:01:33.312+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-25T21:01:33.314+0000] {ModelTraining.py:151} INFO - Starting train_and_select_best_model
+[2025-09-25T21:01:33.346+0000] {ModelTraining.py:68} INFO - Loaded 'train' split from Redis. Shape: (700, 21)
+[2025-09-25T21:01:33.359+0000] {ModelTraining.py:68} INFO - Loaded 'val' split from Redis. Shape: (100, 19)
+[2025-09-25T21:01:33.373+0000] {ModelTraining.py:179} INFO - Heuristic baseline validation accuracy: 0.5800
+[2025-09-25T21:01:33.374+0000] {ModelTraining.py:185} INFO - Training Logistic Regression...
+[2025-09-25T21:01:33.415+0000] {ModelTraining.py:188} INFO - Logistic Regression validation accuracy: 0.7300
+[2025-09-25T21:01:33.416+0000] {ModelTraining.py:190} INFO - Training Decision Tree...
+[2025-09-25T21:01:33.429+0000] {ModelTraining.py:193} INFO - Decision Tree validation accuracy: 0.7400
+[2025-09-25T21:01:33.434+0000] {ModelTraining.py:200} INFO - Saved Logistic Regression to /home/covertype/Covertype/airflow/dags/Models/log_model.pkl
+[2025-09-25T21:01:33.434+0000] {ModelTraining.py:201} INFO - Saved Decision Tree to /home/covertype/Covertype/airflow/dags/Models/dt_model.pkl
+[2025-09-25T21:01:33.435+0000] {ModelTraining.py:121} INFO - NN training: nodes=32, dropout=0.0, lr=0.005, epochs=20
+[2025-09-25T21:01:36.139+0000] {ModelTraining.py:132} INFO - NN config -> val_loss=0.4556, val_acc=0.8300
+[2025-09-25T21:01:36.139+0000] {ModelTraining.py:121} INFO - NN training: nodes=32, dropout=0.0, lr=0.001, epochs=20
+[2025-09-25T21:01:38.338+0000] {ModelTraining.py:132} INFO - NN config -> val_loss=0.5774, val_acc=0.7800
+[2025-09-25T21:01:38.339+0000] {ModelTraining.py:121} INFO - NN training: nodes=32, dropout=0.2, lr=0.005, epochs=20
+[2025-09-25T21:01:40.671+0000] {ModelTraining.py:132} INFO - NN config -> val_loss=0.4380, val_acc=0.8200
+[2025-09-25T21:01:40.672+0000] {ModelTraining.py:121} INFO - NN training: nodes=32, dropout=0.2, lr=0.001, epochs=20
+[2025-09-25T21:01:43.008+0000] {ModelTraining.py:132} INFO - NN config -> val_loss=0.6873, val_acc=0.7100
+[2025-09-25T21:01:43.009+0000] {ModelTraining.py:121} INFO - NN training: nodes=64, dropout=0.0, lr=0.005, epochs=20
+[2025-09-25T21:01:45.850+0000] {ModelTraining.py:132} INFO - NN config -> val_loss=0.4264, val_acc=0.8600
+[2025-09-25T21:01:45.850+0000] {ModelTraining.py:121} INFO - NN training: nodes=64, dropout=0.0, lr=0.001, epochs=20
+[2025-09-25T21:01:48.074+0000] {ModelTraining.py:132} INFO - NN config -> val_loss=0.4841, val_acc=0.8000
+[2025-09-25T21:01:48.075+0000] {ModelTraining.py:121} INFO - NN training: nodes=64, dropout=0.2, lr=0.005, epochs=20
+[2025-09-25T21:01:50.446+0000] {ModelTraining.py:132} INFO - NN config -> val_loss=0.4083, val_acc=0.8300
+[2025-09-25T21:01:50.447+0000] {ModelTraining.py:121} INFO - NN training: nodes=64, dropout=0.2, lr=0.001, epochs=20
+[2025-09-25T21:01:52.903+0000] {ModelTraining.py:132} INFO - NN config -> val_loss=0.5408, val_acc=0.8100
+[2025-09-25T21:01:52.986+0000] {ModelTraining.py:223} INFO - Best NN -> val_loss: 0.4083, val_acc: 0.8300
+[2025-09-25T21:01:53.033+0000] {ModelTraining.py:227} INFO - Saved best NN model to /home/covertype/Covertype/airflow/dags/Models/best_nn_model.h5
+[2025-09-25T21:01:53.034+0000] {ModelTraining.py:235} INFO - Neural network outperformed classical models on val set.
+[2025-09-25T21:01:53.054+0000] {ModelTraining.py:265} INFO - Best NN model stored in Redis under key: Best_Model_Binary (HDF5 bytes)
+[2025-09-25T21:01:53.054+0000] {ModelTraining.py:270} INFO - Model training & selection finished.
+[2025-09-25T21:01:53.055+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-09-25T21:01:53.055+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-25T21:01:53.063+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=model_training.train_and_select_best_model, run_id=manual__2025-09-25T20:49:12.084877+00:00, execution_date=20250925T204912, start_date=20250925T210132, end_date=20250925T210153
+[2025-09-25T21:01:53.134+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-25T21:01:53.156+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T21:01:53.181+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

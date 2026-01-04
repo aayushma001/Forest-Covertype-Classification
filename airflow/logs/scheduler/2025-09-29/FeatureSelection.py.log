@@ -1,0 +1,495 @@
+[2025-09-29T04:03:21.045+0000] {processor.py:161} INFO - Started process (PID=4875) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:03:21.047+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:03:21.050+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:03:21.049+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:03:22.311+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:03:22.326+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.295 seconds
+[2025-09-29T04:04:55.539+0000] {processor.py:161} INFO - Started process (PID=6142) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:04:55.544+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:04:55.549+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:04:55.547+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:04:56.446+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:04:56.457+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.935 seconds
+[2025-09-29T04:05:52.393+0000] {processor.py:161} INFO - Started process (PID=6196) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:05:52.395+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:05:52.401+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:05:52.398+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:05:53.558+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:05:53.570+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.195 seconds
+[2025-09-29T04:06:46.436+0000] {processor.py:161} INFO - Started process (PID=6242) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:06:46.441+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:06:46.443+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:06:46.442+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:06:47.713+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:06:47.742+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.313 seconds
+[2025-09-29T04:07:44.775+0000] {processor.py:161} INFO - Started process (PID=6289) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:07:44.778+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:07:44.780+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:07:44.780+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:07:45.647+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:07:45.654+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.890 seconds
+[2025-09-29T04:08:41.468+0000] {processor.py:161} INFO - Started process (PID=6342) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:08:41.472+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:08:41.475+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:08:41.474+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:08:42.572+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:08:42.586+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.127 seconds
+[2025-09-29T04:09:36.645+0000] {processor.py:161} INFO - Started process (PID=6391) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:09:36.648+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:09:36.650+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:09:36.650+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:09:37.954+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:09:37.963+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.334 seconds
+[2025-09-29T04:10:26.190+0000] {processor.py:161} INFO - Started process (PID=6438) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:10:26.195+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:10:26.198+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:10:26.198+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:10:27.973+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:10:27.980+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.800 seconds
+[2025-09-29T04:11:15.909+0000] {processor.py:161} INFO - Started process (PID=6483) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:11:15.913+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:11:15.915+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:11:15.915+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:11:16.995+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:11:17.013+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.110 seconds
+[2025-09-29T04:12:10.926+0000] {processor.py:161} INFO - Started process (PID=6531) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:12:10.930+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:12:10.933+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:12:10.932+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:12:12.469+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:12:12.484+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.567 seconds
+[2025-09-29T04:13:06.396+0000] {processor.py:161} INFO - Started process (PID=6579) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:13:06.402+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:13:06.404+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:13:06.404+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:13:07.539+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:13:07.550+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.162 seconds
+[2025-09-29T04:14:00.615+0000] {processor.py:161} INFO - Started process (PID=6633) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:14:00.621+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:14:00.623+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:14:00.622+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:14:01.728+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:14:01.738+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.131 seconds
+[2025-09-29T04:14:56.727+0000] {processor.py:161} INFO - Started process (PID=6684) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:14:56.729+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:14:56.732+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:14:56.732+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:14:58.184+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:14:58.202+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.485 seconds
+[2025-09-29T04:15:50.005+0000] {processor.py:161} INFO - Started process (PID=6735) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:15:50.007+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:15:50.010+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:15:50.010+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:15:51.320+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:15:51.330+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.335 seconds
+[2025-09-29T04:16:41.869+0000] {processor.py:161} INFO - Started process (PID=6781) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:16:41.872+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:16:41.874+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:16:41.873+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:16:43.156+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:16:43.166+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.305 seconds
+[2025-09-29T04:17:33.291+0000] {processor.py:161} INFO - Started process (PID=6826) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:17:33.300+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:17:33.314+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:17:33.313+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:17:34.589+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:17:34.599+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.322 seconds
+[2025-09-29T04:18:32.838+0000] {processor.py:161} INFO - Started process (PID=6873) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:18:32.840+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:18:32.842+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:18:32.841+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:18:34.038+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:18:34.049+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.222 seconds
+[2025-09-29T04:19:28.827+0000] {processor.py:161} INFO - Started process (PID=6930) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:19:28.832+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:19:28.834+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:19:28.833+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:19:29.973+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:19:29.983+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.169 seconds
+[2025-09-29T04:20:24.876+0000] {processor.py:161} INFO - Started process (PID=6977) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:20:24.881+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:20:24.884+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:20:24.883+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:20:26.123+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:20:26.133+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.266 seconds
+[2025-09-29T04:21:24.736+0000] {processor.py:161} INFO - Started process (PID=7033) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:21:24.754+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:21:24.758+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:21:24.757+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:21:26.332+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:21:26.344+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.650 seconds
+[2025-09-29T04:22:23.652+0000] {processor.py:161} INFO - Started process (PID=7082) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:22:23.657+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:22:23.660+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:22:23.660+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:22:25.048+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:22:25.062+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.420 seconds
+[2025-09-29T04:23:18.190+0000] {processor.py:161} INFO - Started process (PID=7133) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:23:18.197+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:23:18.200+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:23:18.199+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:23:19.276+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:23:19.284+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.103 seconds
+[2025-09-29T04:24:08.259+0000] {processor.py:161} INFO - Started process (PID=7180) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:24:08.261+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:24:08.264+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:24:08.264+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:24:09.423+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:24:09.434+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.188 seconds
+[2025-09-29T04:25:00.142+0000] {processor.py:161} INFO - Started process (PID=7322) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:25:00.151+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:25:00.154+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:25:00.153+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:25:01.335+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:25:01.345+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.224 seconds
+[2025-09-29T04:25:52.644+0000] {processor.py:161} INFO - Started process (PID=7375) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:25:52.649+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:25:52.651+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:25:52.651+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:25:54.037+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:25:54.051+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.414 seconds
+[2025-09-29T04:26:40.115+0000] {processor.py:161} INFO - Started process (PID=7417) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:26:40.118+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:26:40.121+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:26:40.121+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:26:41.283+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:26:41.295+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.195 seconds
+[2025-09-29T04:27:31.310+0000] {processor.py:161} INFO - Started process (PID=7461) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:27:31.317+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:27:31.319+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:27:31.319+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:27:32.390+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:27:32.401+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.100 seconds
+[2025-09-29T04:28:25.011+0000] {processor.py:161} INFO - Started process (PID=7510) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:28:25.024+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:28:25.030+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:28:25.030+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:28:26.240+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:28:26.248+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.249 seconds
+[2025-09-29T04:29:18.333+0000] {processor.py:161} INFO - Started process (PID=7626) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:29:18.335+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:29:18.337+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:29:18.336+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:29:19.470+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:29:19.481+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.160 seconds
+[2025-09-29T04:30:11.366+0000] {processor.py:161} INFO - Started process (PID=7786) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:30:11.369+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:30:11.373+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:30:11.372+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:30:12.481+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:30:12.489+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.151 seconds
+[2025-09-29T04:31:03.194+0000] {processor.py:161} INFO - Started process (PID=7852) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:31:03.199+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:31:03.204+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:31:03.203+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:31:04.400+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:31:04.409+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.232 seconds
+[2025-09-29T04:32:08.169+0000] {processor.py:161} INFO - Started process (PID=7903) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:32:08.172+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:32:08.174+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:32:08.174+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:32:09.447+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:32:09.459+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.302 seconds
+[2025-09-29T04:33:15.294+0000] {processor.py:161} INFO - Started process (PID=7952) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:33:15.298+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:33:15.303+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:33:15.302+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:33:17.647+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:33:17.670+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 2.397 seconds
+[2025-09-29T04:34:26.926+0000] {processor.py:161} INFO - Started process (PID=8572) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:34:26.928+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:34:26.931+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:34:26.931+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:34:28.161+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:34:28.181+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.265 seconds
+[2025-09-29T04:35:29.302+0000] {processor.py:161} INFO - Started process (PID=8892) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:35:29.305+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:35:29.308+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:35:29.307+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:35:30.471+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:35:30.481+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.189 seconds
+[2025-09-29T04:36:38.284+0000] {processor.py:161} INFO - Started process (PID=9244) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:36:38.288+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:36:38.294+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:36:38.293+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:36:40.761+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:36:40.781+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 2.519 seconds
+[2025-09-29T04:37:42.017+0000] {processor.py:161} INFO - Started process (PID=9575) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:37:42.022+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:37:42.024+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:37:42.024+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:37:43.169+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:37:43.180+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.173 seconds
+[2025-09-29T04:38:37.736+0000] {processor.py:161} INFO - Started process (PID=9857) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:38:37.739+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:38:37.742+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:38:37.741+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:38:39.260+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:38:39.268+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.544 seconds
+[2025-09-29T04:39:23.233+0000] {processor.py:161} INFO - Started process (PID=10098) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:39:23.235+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:39:23.237+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:39:23.236+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:39:23.876+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:39:23.885+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.658 seconds
+[2025-09-29T04:40:02.413+0000] {processor.py:161} INFO - Started process (PID=10305) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:40:02.416+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:40:02.418+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:40:02.418+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:40:03.109+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:40:03.116+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.712 seconds
+[2025-09-29T04:40:40.384+0000] {processor.py:161} INFO - Started process (PID=10515) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:40:40.389+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:40:40.392+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:40:40.391+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:40:41.247+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:40:41.255+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.886 seconds
+[2025-09-29T04:41:16.698+0000] {processor.py:161} INFO - Started process (PID=10716) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:41:16.699+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:41:16.702+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:41:16.702+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:41:17.358+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:41:17.367+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.679 seconds
+[2025-09-29T04:41:54.517+0000] {processor.py:161} INFO - Started process (PID=10919) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:41:54.520+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:41:54.522+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:41:54.522+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:41:55.312+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:41:55.319+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.824 seconds
+[2025-09-29T04:42:33.010+0000] {processor.py:161} INFO - Started process (PID=11132) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:42:33.014+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:42:33.024+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:42:33.023+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:42:34.525+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:42:34.532+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.530 seconds
+[2025-09-29T04:43:11.865+0000] {processor.py:161} INFO - Started process (PID=11345) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:43:11.867+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:43:11.869+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:43:11.869+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:43:12.574+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:43:12.582+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.724 seconds
+[2025-09-29T04:43:53.307+0000] {processor.py:161} INFO - Started process (PID=11602) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:43:53.309+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:43:53.311+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:43:53.310+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:43:54.169+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:43:54.176+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.875 seconds
+[2025-09-29T04:44:33.054+0000] {processor.py:161} INFO - Started process (PID=11818) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:44:33.055+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:44:33.058+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:44:33.057+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:44:33.859+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:44:33.868+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.822 seconds
+[2025-09-29T04:45:15.719+0000] {processor.py:161} INFO - Started process (PID=12080) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:45:15.724+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:45:15.726+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:45:15.725+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:45:16.471+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:45:16.479+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.766 seconds
+[2025-09-29T04:45:54.283+0000] {processor.py:161} INFO - Started process (PID=12290) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:45:54.286+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:45:54.288+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:45:54.287+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:45:54.993+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:45:55.001+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.724 seconds
+[2025-09-29T04:46:31.007+0000] {processor.py:161} INFO - Started process (PID=12484) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:46:31.009+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:46:31.011+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:46:31.010+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:46:31.974+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:46:31.980+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.984 seconds
+[2025-09-29T04:47:14.795+0000] {processor.py:161} INFO - Started process (PID=12710) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:47:14.799+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:47:14.803+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:47:14.802+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:47:15.895+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:47:15.902+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.118 seconds
+[2025-09-29T04:47:55.476+0000] {processor.py:161} INFO - Started process (PID=12916) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:47:55.479+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:47:55.480+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:47:55.480+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:47:56.632+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:47:56.641+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.173 seconds
+[2025-09-29T04:48:41.197+0000] {processor.py:161} INFO - Started process (PID=13237) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:48:41.200+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:48:41.203+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:48:41.203+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:48:41.984+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:48:41.991+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.809 seconds
+[2025-09-29T04:49:24.097+0000] {processor.py:161} INFO - Started process (PID=13468) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:49:24.099+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:49:24.101+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:49:24.100+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:49:25.000+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:49:25.013+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.925 seconds
+[2025-09-29T04:50:08.520+0000] {processor.py:161} INFO - Started process (PID=13712) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:50:08.523+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:50:08.525+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:50:08.525+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:50:09.596+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:50:09.603+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.093 seconds
+[2025-09-29T04:50:52.939+0000] {processor.py:161} INFO - Started process (PID=13952) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:50:52.940+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:50:52.943+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:50:52.942+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:50:53.877+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:50:53.886+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.958 seconds
+[2025-09-29T04:51:34.464+0000] {processor.py:161} INFO - Started process (PID=14171) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:51:34.466+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:51:34.468+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:51:34.468+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:51:35.414+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:51:35.423+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.967 seconds
+[2025-09-29T04:52:15.442+0000] {processor.py:161} INFO - Started process (PID=14395) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:52:15.444+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:52:15.447+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:52:15.447+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:52:16.469+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:52:16.476+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.048 seconds
+[2025-09-29T04:52:58.746+0000] {processor.py:161} INFO - Started process (PID=14627) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:52:58.748+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:52:58.750+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:52:58.750+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:52:59.594+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:52:59.601+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.862 seconds
+[2025-09-29T04:53:40.313+0000] {processor.py:161} INFO - Started process (PID=14853) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:53:40.315+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:53:40.317+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:53:40.317+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:53:41.422+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:53:41.429+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.125 seconds
+[2025-09-29T04:54:55.249+0000] {processor.py:161} INFO - Started process (PID=15253) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:54:55.251+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:54:55.253+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:54:55.253+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:54:56.306+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:54:56.315+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.076 seconds
+[2025-09-29T04:55:33.866+0000] {processor.py:161} INFO - Started process (PID=15470) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:55:33.869+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:55:33.872+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:55:33.871+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:55:34.831+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:55:34.842+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.983 seconds
+[2025-09-29T04:56:28.739+0000] {processor.py:161} INFO - Started process (PID=15763) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:56:28.742+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:56:28.754+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:56:28.753+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:56:31.370+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:56:31.390+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 2.664 seconds
+[2025-09-29T04:57:50.734+0000] {processor.py:161} INFO - Started process (PID=16127) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:57:50.742+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:57:50.747+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:57:50.746+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:57:53.984+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:57:54.011+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.297 seconds
+[2025-09-29T04:59:30.007+0000] {processor.py:161} INFO - Started process (PID=16559) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:59:30.019+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T04:59:30.027+0000] {logging_mixin.py:188} INFO - [2025-09-29T04:59:30.026+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:59:32.735+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T04:59:32.758+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 2.782 seconds
+[2025-09-29T05:01:03.286+0000] {processor.py:161} INFO - Started process (PID=16982) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:01:03.291+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:01:03.299+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:01:03.297+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:01:06.280+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:01:06.313+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.062 seconds
+[2025-09-29T05:02:35.592+0000] {processor.py:161} INFO - Started process (PID=17384) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:02:35.595+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:02:35.599+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:02:35.598+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:02:38.747+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:02:38.771+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.193 seconds
+[2025-09-29T05:04:11.639+0000] {processor.py:161} INFO - Started process (PID=17801) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:04:11.646+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:04:11.650+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:04:11.648+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:04:14.943+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:04:14.957+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.355 seconds
+[2025-09-29T05:05:33.860+0000] {processor.py:161} INFO - Started process (PID=18182) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:05:33.864+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:05:33.866+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:05:33.866+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:05:34.694+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:05:34.706+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.860 seconds
+[2025-09-29T05:06:21.026+0000] {processor.py:161} INFO - Started process (PID=18426) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:06:21.031+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:06:21.034+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:06:21.033+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:06:22.039+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:06:22.051+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.035 seconds
+[2025-09-29T05:07:01.756+0000] {processor.py:161} INFO - Started process (PID=18641) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:07:01.758+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:07:01.760+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:07:01.759+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:07:02.460+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:07:02.468+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.720 seconds
+[2025-09-29T05:07:37.205+0000] {processor.py:161} INFO - Started process (PID=18837) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:07:37.208+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:07:37.210+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:07:37.209+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:07:37.970+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:07:37.978+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.780 seconds
+[2025-09-29T05:08:19.629+0000] {processor.py:161} INFO - Started process (PID=19056) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:08:19.632+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:08:19.634+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:08:19.634+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:08:20.580+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:08:20.588+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.967 seconds
+[2025-09-29T05:09:03.029+0000] {processor.py:161} INFO - Started process (PID=19299) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:09:03.031+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:09:03.033+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:09:03.032+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:09:04.115+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:09:04.124+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.102 seconds
+[2025-09-29T05:09:47.237+0000] {processor.py:161} INFO - Started process (PID=19525) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:09:47.239+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:09:47.240+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:09:47.240+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:09:47.991+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:09:47.998+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.768 seconds
+[2025-09-29T05:10:30.488+0000] {processor.py:161} INFO - Started process (PID=19758) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:10:30.491+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:10:30.496+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:10:30.495+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:10:31.344+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:10:31.351+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.875 seconds
+[2025-09-29T05:11:12.152+0000] {processor.py:161} INFO - Started process (PID=19980) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:11:12.155+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:11:12.158+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:11:12.157+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:11:13.033+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:11:13.040+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.903 seconds
+[2025-09-29T05:11:48.813+0000] {processor.py:161} INFO - Started process (PID=20183) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:11:48.816+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:11:48.820+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:11:48.819+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:11:49.572+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:11:49.580+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.783 seconds
+[2025-09-29T05:12:30.177+0000] {processor.py:161} INFO - Started process (PID=20400) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:12:30.179+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:12:30.181+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:12:30.180+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:12:30.986+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:12:30.993+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.824 seconds
+[2025-09-29T05:13:46.530+0000] {processor.py:161} INFO - Started process (PID=20818) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:13:46.533+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:13:46.536+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:13:46.535+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:13:47.474+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:13:47.481+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.965 seconds
+[2025-09-29T05:15:07.318+0000] {processor.py:161} INFO - Started process (PID=21183) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:15:07.333+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:15:07.342+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:15:07.340+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:15:10.061+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:15:10.089+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 2.787 seconds
+[2025-09-29T05:16:38.737+0000] {processor.py:161} INFO - Started process (PID=21593) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:16:38.741+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:16:38.745+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:16:38.744+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:16:42.062+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:16:42.101+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.377 seconds
+[2025-09-29T05:17:52.606+0000] {processor.py:161} INFO - Started process (PID=22069) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:17:52.611+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:17:52.621+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:17:52.619+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:17:53.725+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:17:53.742+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.144 seconds
+[2025-09-29T05:18:36.112+0000] {processor.py:161} INFO - Started process (PID=22311) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:18:36.118+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:18:36.122+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:18:36.122+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:18:36.900+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:18:36.907+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.804 seconds
+[2025-09-29T05:19:29.041+0000] {processor.py:161} INFO - Started process (PID=22572) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:19:29.061+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:19:29.068+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:19:29.067+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:19:32.608+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:19:32.642+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.669 seconds
+[2025-09-29T05:20:44.251+0000] {processor.py:161} INFO - Started process (PID=22887) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:20:44.270+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:20:44.279+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:20:44.274+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:20:48.464+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:20:48.506+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 4.303 seconds
+[2025-09-29T05:21:56.497+0000] {processor.py:161} INFO - Started process (PID=23254) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:21:56.499+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:21:56.501+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:21:56.500+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:21:57.168+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:21:57.175+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.687 seconds
+[2025-09-29T05:22:40.739+0000] {processor.py:161} INFO - Started process (PID=23493) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:22:40.742+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:22:40.747+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:22:40.746+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:22:41.808+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:22:41.817+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.096 seconds
+[2025-09-29T05:23:26.288+0000] {processor.py:161} INFO - Started process (PID=23735) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:23:26.290+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:23:26.292+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:23:26.292+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:23:27.014+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:23:27.021+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.743 seconds
+[2025-09-29T05:24:08.883+0000] {processor.py:161} INFO - Started process (PID=23971) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:24:08.886+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:24:08.890+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:24:08.889+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:24:09.818+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:24:09.829+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.959 seconds
+[2025-09-29T05:24:50.325+0000] {processor.py:161} INFO - Started process (PID=24191) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:24:50.327+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:24:50.329+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:24:50.329+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:24:51.004+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:24:51.018+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.702 seconds
+[2025-09-29T05:25:29.659+0000] {processor.py:161} INFO - Started process (PID=24404) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:25:29.661+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:25:29.663+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:25:29.663+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:25:30.427+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:25:30.434+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.789 seconds
+[2025-09-29T05:26:13.668+0000] {processor.py:161} INFO - Started process (PID=24638) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:26:13.671+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:26:13.673+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:26:13.673+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:26:14.436+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:26:14.444+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.788 seconds
+[2025-09-29T05:27:08.162+0000] {processor.py:161} INFO - Started process (PID=24920) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:27:08.167+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:27:08.176+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:27:08.174+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:27:11.342+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:27:11.367+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.224 seconds
+[2025-09-29T05:28:34.076+0000] {processor.py:161} INFO - Started process (PID=25291) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:28:34.088+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:28:34.096+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:28:34.095+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:28:37.630+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:28:37.661+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.596 seconds
+[2025-09-29T05:30:15.391+0000] {processor.py:161} INFO - Started process (PID=25735) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:30:15.397+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T05:30:15.403+0000] {logging_mixin.py:188} INFO - [2025-09-29T05:30:15.402+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:30:18.484+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T05:30:18.510+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 3.144 seconds
+[2025-09-29T14:52:36.893+0000] {processor.py:161} INFO - Started process (PID=8304) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:52:36.896+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T14:52:36.898+0000] {logging_mixin.py:188} INFO - [2025-09-29T14:52:36.898+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:52:37.513+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:52:37.519+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 0.632 seconds
+[2025-09-29T14:53:57.048+0000] {processor.py:161} INFO - Started process (PID=9745) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:53:57.051+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T14:53:57.054+0000] {logging_mixin.py:188} INFO - [2025-09-29T14:53:57.053+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:53:58.340+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:53:58.355+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 1.323 seconds
+[2025-09-29T14:55:00.539+0000] {processor.py:161} INFO - Started process (PID=10050) to work on /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:55:00.579+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/FeatureSelection.py for tasks to queue
+[2025-09-29T14:55:00.606+0000] {logging_mixin.py:188} INFO - [2025-09-29T14:55:00.598+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:55:03.050+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/FeatureSelection.py
+[2025-09-29T14:55:03.065+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/FeatureSelection.py took 2.811 seconds

@@ -1,0 +1,17 @@
+[2025-09-07T09:23:16.391+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-07T09:23:16.436+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_ingestion.validate_csv manual__2025-09-07T09:22:33.397256+00:00 [queued]>
+[2025-09-07T09:23:16.445+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_ingestion.validate_csv manual__2025-09-07T09:22:33.397256+00:00 [queued]>
+[2025-09-07T09:23:16.446+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-07T09:23:16.497+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_ingestion.validate_csv> on 2025-09-07 09:22:33.397256+00:00
+[2025-09-07T09:23:16.517+0000] {standard_task_runner.py:64} INFO - Started process 140436 to run task
+[2025-09-07T09:23:16.524+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_ingestion.validate_csv', 'manual__2025-09-07T09:22:33.397256+00:00', '--job-id', '33', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmp7egvvl97']
+[2025-09-07T09:23:16.525+0000] {standard_task_runner.py:91} INFO - Job 33: Subtask data_ingestion.validate_csv
+[2025-09-07T09:23:16.606+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_ingestion.validate_csv manual__2025-09-07T09:22:33.397256+00:00 [running]> on host Mlops
+[2025-09-07T09:23:16.717+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_ingestion.validate_csv' AIRFLOW_CTX_EXECUTION_DATE='2025-09-07T09:22:33.397256+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-07T09:22:33.397256+00:00'
+[2025-09-07T09:23:16.718+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-07T09:23:18.726+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-09-07T09:23:18.727+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-07T09:23:18.735+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_ingestion.validate_csv, run_id=manual__2025-09-07T09:22:33.397256+00:00, execution_date=20250907T092233, start_date=20250907T092316, end_date=20250907T092318
+[2025-09-07T09:23:18.804+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-07T09:23:18.845+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-07T09:23:18.864+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

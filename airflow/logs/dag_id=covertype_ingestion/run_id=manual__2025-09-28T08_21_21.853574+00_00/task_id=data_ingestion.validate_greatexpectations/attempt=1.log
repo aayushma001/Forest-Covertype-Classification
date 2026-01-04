@@ -1,0 +1,1192 @@
+[2025-09-28T08:26:17.627+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-28T08:26:17.642+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_ingestion.validate_greatexpectations manual__2025-09-28T08:21:21.853574+00:00 [queued]>
+[2025-09-28T08:26:17.649+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_ingestion.validate_greatexpectations manual__2025-09-28T08:21:21.853574+00:00 [queued]>
+[2025-09-28T08:26:17.650+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-28T08:26:17.678+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_ingestion.validate_greatexpectations> on 2025-09-28 08:21:21.853574+00:00
+[2025-09-28T08:26:17.690+0000] {standard_task_runner.py:64} INFO - Started process 76954 to run task
+[2025-09-28T08:26:17.694+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_ingestion.validate_greatexpectations', 'manual__2025-09-28T08:21:21.853574+00:00', '--job-id', '704', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmptzmg9zsa']
+[2025-09-28T08:26:17.695+0000] {standard_task_runner.py:91} INFO - Job 704: Subtask data_ingestion.validate_greatexpectations
+[2025-09-28T08:26:17.743+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_ingestion.validate_greatexpectations manual__2025-09-28T08:21:21.853574+00:00 [running]> on host Mlops
+[2025-09-28T08:26:17.813+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_ingestion.validate_greatexpectations' AIRFLOW_CTX_EXECUTION_DATE='2025-09-28T08:21:21.853574+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-28T08:21:21.853574+00:00'
+[2025-09-28T08:26:17.814+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-28T08:26:23.369+0000] {context_factory.py:375} INFO - Could not find local file-backed GX project
+[2025-09-28T08:26:23.371+0000] {base.py:2152} INFO - Created temporary directory '/tmp/tmp8ed4db9x' for ephemeral docs site
+[2025-09-28T08:26:23.373+0000] {abstract_data_context.py:5626} INFO - EphemeralDataContext has not implemented `_load_fluent_config()` returning empty `GxConfig`
+[2025-09-28T08:26:23.374+0000] {config.py:185} INFO - Loading 'datasources' ->
+[]
+[2025-09-28T08:26:23.500+0000] {logging_mixin.py:188} INFO - Context type: EphemeralDataContext
+[2025-09-28T08:26:23.826+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:23.830+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/1 [00:00<?, ?it/s]
+[2025-09-28T08:26:23.831+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/1 [00:00<?, ?it/s]
+[2025-09-28T08:26:23.832+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 1/1 [00:00<00:00, 953.25it/s]
+[2025-09-28T08:26:23.833+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 1/1 [00:00<00:00, 530.99it/s]
+[2025-09-28T08:26:23.833+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 1/1 [00:00<00:00, 459.55it/s]
+[2025-09-28T08:26:23.833+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 1/1 [00:00<00:00, 414.01it/s]
+[2025-09-28T08:26:23.838+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/3 [00:00<?, ?it/s]
+[2025-09-28T08:26:23.838+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/3 [00:00<?, ?it/s]
+[2025-09-28T08:26:23.840+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  33%|###3      | 1/3 [00:00<00:00, 564.74it/s]
+[2025-09-28T08:26:23.840+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  33%|###3      | 1/3 [00:00<00:00, 388.00it/s]
+[2025-09-28T08:26:23.841+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  67%|######6   | 2/3 [00:00<00:00, 629.44it/s]
+[2025-09-28T08:26:23.842+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  67%|######6   | 2/3 [00:00<00:00, 496.66it/s]
+[2025-09-28T08:26:23.843+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 3/3 [00:00<00:00, 633.64it/s]
+[2025-09-28T08:26:23.844+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 3/3 [00:00<00:00, 520.84it/s]
+[2025-09-28T08:26:23.845+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 3/3 [00:00<00:00, 401.95it/s]
+[2025-09-28T08:26:23.846+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 3/3 [00:00<00:00, 373.23it/s]
+[2025-09-28T08:26:23.848+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:23.854+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-28T08:26:23.854+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-28T08:26:23.855+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 1784.05it/s]
+[2025-09-28T08:26:23.857+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 795.73it/s] 
+[2025-09-28T08:26:23.857+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 996.82it/s]
+[2025-09-28T08:26:23.858+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 721.46it/s]
+[2025-09-28T08:26:23.860+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 733.82it/s]
+[2025-09-28T08:26:23.861+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 601.70it/s]
+[2025-09-28T08:26:23.863+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 686.56it/s]
+[2025-09-28T08:26:23.864+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 632.50it/s]
+[2025-09-28T08:26:23.865+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 568.92it/s]
+[2025-09-28T08:26:23.865+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 552.08it/s]
+[2025-09-28T08:26:23.869+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:23.882+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:23.883+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:23.884+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1766.39it/s]
+[2025-09-28T08:26:23.886+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 564.32it/s] 
+[2025-09-28T08:26:23.887+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 740.61it/s]
+[2025-09-28T08:26:23.889+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 471.16it/s]
+[2025-09-28T08:26:24.198+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 15.86it/s] 
+[2025-09-28T08:26:24.199+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 15.86it/s]
+[2025-09-28T08:26:24.201+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 15.86it/s]
+[2025-09-28T08:26:24.602+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 10.41it/s]
+[2025-09-28T08:26:24.603+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 10.41it/s]
+[2025-09-28T08:26:24.604+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 10.41it/s]
+[2025-09-28T08:26:24.605+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 10.41it/s]
+[2025-09-28T08:26:24.605+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 11.07it/s]
+[2025-09-28T08:26:24.607+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:24.619+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:24.620+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:24.620+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2632.96it/s]
+[2025-09-28T08:26:24.623+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 643.15it/s] 
+[2025-09-28T08:26:24.623+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 866.83it/s]
+[2025-09-28T08:26:24.625+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 538.56it/s]
+[2025-09-28T08:26:24.699+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 62.76it/s] 
+[2025-09-28T08:26:24.702+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 60.88it/s]
+[2025-09-28T08:26:24.757+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.07it/s]
+[2025-09-28T08:26:24.758+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.07it/s]
+[2025-09-28T08:26:24.759+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.07it/s]
+[2025-09-28T08:26:24.760+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.07it/s]
+[2025-09-28T08:26:24.760+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 57.07it/s]
+[2025-09-28T08:26:24.762+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:24.771+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:24.772+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:24.773+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2147.62it/s]
+[2025-09-28T08:26:24.775+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 568.68it/s] 
+[2025-09-28T08:26:24.776+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 741.92it/s]
+[2025-09-28T08:26:24.778+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 453.14it/s]
+[2025-09-28T08:26:24.848+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 65.97it/s] 
+[2025-09-28T08:26:24.850+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 63.91it/s]
+[2025-09-28T08:26:24.910+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.04it/s]
+[2025-09-28T08:26:24.910+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.04it/s]
+[2025-09-28T08:26:24.912+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.04it/s]
+[2025-09-28T08:26:24.912+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.04it/s]
+[2025-09-28T08:26:24.913+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 56.82it/s]
+[2025-09-28T08:26:24.916+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:24.929+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:24.930+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:24.931+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2465.06it/s]
+[2025-09-28T08:26:24.933+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 579.16it/s] 
+[2025-09-28T08:26:24.934+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 751.13it/s]
+[2025-09-28T08:26:24.937+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 440.56it/s]
+[2025-09-28T08:26:24.997+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 74.22it/s] 
+[2025-09-28T08:26:25.001+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 70.86it/s]
+[2025-09-28T08:26:25.085+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 51.77it/s]
+[2025-09-28T08:26:25.086+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 51.77it/s]
+[2025-09-28T08:26:25.088+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 51.77it/s]
+[2025-09-28T08:26:25.088+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 51.77it/s]
+[2025-09-28T08:26:25.089+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 50.43it/s]
+[2025-09-28T08:26:25.094+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:25.107+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.108+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.109+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1975.18it/s]
+[2025-09-28T08:26:25.111+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 523.73it/s] 
+[2025-09-28T08:26:25.112+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 693.27it/s]
+[2025-09-28T08:26:25.115+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 418.93it/s]
+[2025-09-28T08:26:25.210+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 48.66it/s] 
+[2025-09-28T08:26:25.211+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 48.66it/s]
+[2025-09-28T08:26:25.214+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 48.66it/s]
+[2025-09-28T08:26:25.266+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 48.66it/s]
+[2025-09-28T08:26:25.267+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 48.66it/s]
+[2025-09-28T08:26:25.268+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 48.66it/s]
+[2025-09-28T08:26:25.268+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 49.78it/s]
+[2025-09-28T08:26:25.271+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:25.281+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.281+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.282+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2214.52it/s]
+[2025-09-28T08:26:25.285+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 600.56it/s] 
+[2025-09-28T08:26:25.285+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 759.61it/s]
+[2025-09-28T08:26:25.288+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 477.02it/s]
+[2025-09-28T08:26:25.334+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 95.72it/s] 
+[2025-09-28T08:26:25.336+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 91.62it/s]
+[2025-09-28T08:26:25.382+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.46it/s]
+[2025-09-28T08:26:25.383+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.46it/s]
+[2025-09-28T08:26:25.384+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.46it/s]
+[2025-09-28T08:26:25.384+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.46it/s]
+[2025-09-28T08:26:25.385+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 77.49it/s]
+[2025-09-28T08:26:25.387+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:25.398+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.398+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.399+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 3247.62it/s]
+[2025-09-28T08:26:25.401+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 678.31it/s] 
+[2025-09-28T08:26:25.401+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 898.91it/s]
+[2025-09-28T08:26:25.404+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 515.61it/s]
+[2025-09-28T08:26:25.641+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 20.55it/s] 
+[2025-09-28T08:26:25.642+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 20.55it/s]
+[2025-09-28T08:26:25.645+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 20.55it/s]
+[2025-09-28T08:26:25.721+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 20.55it/s]
+[2025-09-28T08:26:25.722+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 20.55it/s]
+[2025-09-28T08:26:25.723+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 20.55it/s]
+[2025-09-28T08:26:25.723+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 24.62it/s]
+[2025-09-28T08:26:25.726+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:25.744+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.744+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.746+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1505.49it/s]
+[2025-09-28T08:26:25.751+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 308.46it/s] 
+[2025-09-28T08:26:25.752+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 400.08it/s]
+[2025-09-28T08:26:25.756+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 260.05it/s]
+[2025-09-28T08:26:25.837+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 53.74it/s] 
+[2025-09-28T08:26:25.844+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 50.20it/s]
+[2025-09-28T08:26:25.924+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 44.40it/s]
+[2025-09-28T08:26:25.925+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 44.40it/s]
+[2025-09-28T08:26:25.926+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 44.40it/s]
+[2025-09-28T08:26:25.927+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 44.40it/s]
+[2025-09-28T08:26:25.927+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 43.73it/s]
+[2025-09-28T08:26:25.930+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:25.940+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.941+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:25.941+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2189.09it/s]
+[2025-09-28T08:26:25.946+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 388.72it/s] 
+[2025-09-28T08:26:25.946+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 504.93it/s]
+[2025-09-28T08:26:25.951+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 281.95it/s]
+[2025-09-28T08:26:26.027+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 58.01it/s] 
+[2025-09-28T08:26:26.029+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 56.29it/s]
+[2025-09-28T08:26:26.094+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 52.06it/s]
+[2025-09-28T08:26:26.095+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 52.06it/s]
+[2025-09-28T08:26:26.096+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 52.06it/s]
+[2025-09-28T08:26:26.097+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 52.06it/s]
+[2025-09-28T08:26:26.097+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 51.16it/s]
+[2025-09-28T08:26:26.099+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:26.109+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.109+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.110+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2177.73it/s]
+[2025-09-28T08:26:26.113+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 555.28it/s] 
+[2025-09-28T08:26:26.113+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 724.91it/s]
+[2025-09-28T08:26:26.116+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 465.12it/s]
+[2025-09-28T08:26:26.166+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.64it/s] 
+[2025-09-28T08:26:26.169+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 83.99it/s]
+[2025-09-28T08:26:26.217+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.24it/s]
+[2025-09-28T08:26:26.218+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.24it/s]
+[2025-09-28T08:26:26.219+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.24it/s]
+[2025-09-28T08:26:26.220+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.24it/s]
+[2025-09-28T08:26:26.220+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.84it/s]
+[2025-09-28T08:26:26.223+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:26.239+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.239+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.240+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1633.30it/s]
+[2025-09-28T08:26:26.243+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 475.36it/s] 
+[2025-09-28T08:26:26.244+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 628.33it/s]
+[2025-09-28T08:26:26.247+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 395.81it/s]
+[2025-09-28T08:26:26.296+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.80it/s] 
+[2025-09-28T08:26:26.299+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 84.14it/s]
+[2025-09-28T08:26:26.344+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.59it/s]
+[2025-09-28T08:26:26.344+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.59it/s]
+[2025-09-28T08:26:26.346+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.59it/s]
+[2025-09-28T08:26:26.346+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.59it/s]
+[2025-09-28T08:26:26.346+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.63it/s]
+[2025-09-28T08:26:26.349+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:26.357+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.358+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.358+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2870.84it/s]
+[2025-09-28T08:26:26.361+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 672.60it/s] 
+[2025-09-28T08:26:26.361+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 885.43it/s]
+[2025-09-28T08:26:26.363+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 544.29it/s]
+[2025-09-28T08:26:26.418+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 83.05it/s] 
+[2025-09-28T08:26:26.420+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 80.26it/s]
+[2025-09-28T08:26:26.473+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.49it/s]
+[2025-09-28T08:26:26.473+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.49it/s]
+[2025-09-28T08:26:26.475+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.49it/s]
+[2025-09-28T08:26:26.475+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.49it/s]
+[2025-09-28T08:26:26.475+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.08it/s]
+[2025-09-28T08:26:26.477+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:26.489+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.489+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.490+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1887.20it/s]
+[2025-09-28T08:26:26.494+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 446.04it/s] 
+[2025-09-28T08:26:26.494+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 606.23it/s]
+[2025-09-28T08:26:26.496+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 412.72it/s]
+[2025-09-28T08:26:26.551+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 80.54it/s] 
+[2025-09-28T08:26:26.553+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 77.96it/s]
+[2025-09-28T08:26:26.610+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 66.24it/s]
+[2025-09-28T08:26:26.610+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 66.24it/s]
+[2025-09-28T08:26:26.612+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 66.24it/s]
+[2025-09-28T08:26:26.612+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 66.24it/s]
+[2025-09-28T08:26:26.612+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 64.98it/s]
+[2025-09-28T08:26:26.614+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:26.627+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.628+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.629+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2528.21it/s]
+[2025-09-28T08:26:26.631+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 590.00it/s] 
+[2025-09-28T08:26:26.632+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 757.37it/s]
+[2025-09-28T08:26:26.635+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 434.21it/s]
+[2025-09-28T08:26:26.691+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 79.63it/s] 
+[2025-09-28T08:26:26.693+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 76.55it/s]
+[2025-09-28T08:26:26.747+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.26it/s]
+[2025-09-28T08:26:26.748+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.26it/s]
+[2025-09-28T08:26:26.750+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.26it/s]
+[2025-09-28T08:26:26.750+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.26it/s]
+[2025-09-28T08:26:26.750+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 65.44it/s]
+[2025-09-28T08:26:26.753+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:26.762+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.762+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.763+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2633.79it/s]
+[2025-09-28T08:26:26.765+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 670.71it/s] 
+[2025-09-28T08:26:26.766+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 862.02it/s]
+[2025-09-28T08:26:26.768+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 527.36it/s]
+[2025-09-28T08:26:26.819+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.68it/s] 
+[2025-09-28T08:26:26.821+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 84.62it/s]
+[2025-09-28T08:26:26.869+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.86it/s]
+[2025-09-28T08:26:26.870+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.86it/s]
+[2025-09-28T08:26:26.871+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.86it/s]
+[2025-09-28T08:26:26.871+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.86it/s]
+[2025-09-28T08:26:26.872+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 73.09it/s]
+[2025-09-28T08:26:26.874+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:26.882+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.883+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:26.884+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2579.52it/s]
+[2025-09-28T08:26:26.886+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 650.23it/s] 
+[2025-09-28T08:26:26.886+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 837.30it/s]
+[2025-09-28T08:26:26.888+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 537.69it/s]
+[2025-09-28T08:26:26.936+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 94.31it/s] 
+[2025-09-28T08:26:26.941+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 86.00it/s]
+[2025-09-28T08:26:26.995+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.36it/s]
+[2025-09-28T08:26:26.996+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.36it/s]
+[2025-09-28T08:26:26.997+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.36it/s]
+[2025-09-28T08:26:26.998+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.36it/s]
+[2025-09-28T08:26:26.998+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.48it/s]
+[2025-09-28T08:26:27.000+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:27.009+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.009+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.010+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2558.28it/s]
+[2025-09-28T08:26:27.013+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 514.26it/s] 
+[2025-09-28T08:26:27.013+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 647.57it/s]
+[2025-09-28T08:26:27.015+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 456.45it/s]
+[2025-09-28T08:26:27.075+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 75.17it/s] 
+[2025-09-28T08:26:27.078+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 72.10it/s]
+[2025-09-28T08:26:27.131+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 65.78it/s]
+[2025-09-28T08:26:27.131+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 65.78it/s]
+[2025-09-28T08:26:27.132+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 65.78it/s]
+[2025-09-28T08:26:27.132+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 65.78it/s]
+[2025-09-28T08:26:27.133+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 64.61it/s]
+[2025-09-28T08:26:27.135+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:27.145+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.145+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.146+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2014.07it/s]
+[2025-09-28T08:26:27.149+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 576.14it/s] 
+[2025-09-28T08:26:27.149+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 739.30it/s]
+[2025-09-28T08:26:27.152+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 467.04it/s]
+[2025-09-28T08:26:27.200+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 91.40it/s] 
+[2025-09-28T08:26:27.202+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.54it/s]
+[2025-09-28T08:26:27.250+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.11it/s]
+[2025-09-28T08:26:27.251+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.11it/s]
+[2025-09-28T08:26:27.252+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.11it/s]
+[2025-09-28T08:26:27.253+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.11it/s]
+[2025-09-28T08:26:27.253+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.26it/s]
+[2025-09-28T08:26:27.256+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:27.267+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.267+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.268+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2744.96it/s]
+[2025-09-28T08:26:27.270+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 660.52it/s] 
+[2025-09-28T08:26:27.271+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 870.97it/s]
+[2025-09-28T08:26:27.273+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 529.54it/s]
+[2025-09-28T08:26:27.324+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.41it/s] 
+[2025-09-28T08:26:27.327+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 83.53it/s]
+[2025-09-28T08:26:27.396+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.38it/s]
+[2025-09-28T08:26:27.396+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.38it/s]
+[2025-09-28T08:26:27.397+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.38it/s]
+[2025-09-28T08:26:27.398+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.38it/s]
+[2025-09-28T08:26:27.398+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.15it/s]
+[2025-09-28T08:26:27.401+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:27.409+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.410+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.410+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2228.05it/s]
+[2025-09-28T08:26:27.413+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 633.53it/s] 
+[2025-09-28T08:26:27.413+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 843.02it/s]
+[2025-09-28T08:26:27.415+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 511.21it/s]
+[2025-09-28T08:26:27.462+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 95.63it/s] 
+[2025-09-28T08:26:27.464+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 91.69it/s]
+[2025-09-28T08:26:27.509+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 80.15it/s]
+[2025-09-28T08:26:27.511+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.04it/s]
+[2025-09-28T08:26:27.511+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.04it/s]
+[2025-09-28T08:26:27.512+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.04it/s]
+[2025-09-28T08:26:27.512+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 78.23it/s]
+[2025-09-28T08:26:27.514+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:27.524+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.524+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.525+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2065.65it/s]
+[2025-09-28T08:26:27.528+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 532.85it/s] 
+[2025-09-28T08:26:27.529+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 687.10it/s]
+[2025-09-28T08:26:27.531+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 447.58it/s]
+[2025-09-28T08:26:27.584+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 84.40it/s] 
+[2025-09-28T08:26:27.586+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 81.28it/s]
+[2025-09-28T08:26:27.638+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.52it/s]
+[2025-09-28T08:26:27.639+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.52it/s]
+[2025-09-28T08:26:27.640+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.52it/s]
+[2025-09-28T08:26:27.640+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.52it/s]
+[2025-09-28T08:26:27.640+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.97it/s]
+[2025-09-28T08:26:27.643+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:27.652+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.652+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.653+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2982.09it/s]
+[2025-09-28T08:26:27.655+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 630.06it/s] 
+[2025-09-28T08:26:27.656+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 828.75it/s]
+[2025-09-28T08:26:27.659+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 451.73it/s]
+[2025-09-28T08:26:27.722+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 72.30it/s] 
+[2025-09-28T08:26:27.724+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 69.71it/s]
+[2025-09-28T08:26:27.772+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.12it/s]
+[2025-09-28T08:26:27.772+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.12it/s]
+[2025-09-28T08:26:27.773+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.12it/s]
+[2025-09-28T08:26:27.774+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.12it/s]
+[2025-09-28T08:26:27.774+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 65.81it/s]
+[2025-09-28T08:26:27.776+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:27.787+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.787+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.788+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2420.95it/s]
+[2025-09-28T08:26:27.790+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 641.72it/s] 
+[2025-09-28T08:26:27.791+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 793.17it/s]
+[2025-09-28T08:26:27.793+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 499.46it/s]
+[2025-09-28T08:26:27.846+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 84.50it/s] 
+[2025-09-28T08:26:27.849+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 81.04it/s]
+[2025-09-28T08:26:27.899+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.35it/s]
+[2025-09-28T08:26:27.900+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.35it/s]
+[2025-09-28T08:26:27.901+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.35it/s]
+[2025-09-28T08:26:27.901+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.35it/s]
+[2025-09-28T08:26:27.901+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.79it/s]
+[2025-09-28T08:26:27.904+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:27.913+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.913+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:27.914+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2678.36it/s]
+[2025-09-28T08:26:27.916+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 659.43it/s] 
+[2025-09-28T08:26:27.917+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 869.83it/s]
+[2025-09-28T08:26:27.919+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 512.02it/s]
+[2025-09-28T08:26:27.971+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.07it/s] 
+[2025-09-28T08:26:27.973+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 84.25it/s]
+[2025-09-28T08:26:28.021+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.12it/s]
+[2025-09-28T08:26:28.022+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.12it/s]
+[2025-09-28T08:26:28.023+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.12it/s]
+[2025-09-28T08:26:28.023+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.12it/s]
+[2025-09-28T08:26:28.023+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 72.63it/s]
+[2025-09-28T08:26:28.025+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:28.034+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.035+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.035+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2701.65it/s]
+[2025-09-28T08:26:28.038+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 668.04it/s] 
+[2025-09-28T08:26:28.038+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 873.09it/s]
+[2025-09-28T08:26:28.040+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 527.06it/s]
+[2025-09-28T08:26:28.086+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 97.06it/s] 
+[2025-09-28T08:26:28.088+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 93.11it/s]
+[2025-09-28T08:26:28.135+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.51it/s]
+[2025-09-28T08:26:28.136+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.51it/s]
+[2025-09-28T08:26:28.137+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.51it/s]
+[2025-09-28T08:26:28.137+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 79.51it/s]
+[2025-09-28T08:26:28.137+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 77.98it/s]
+[2025-09-28T08:26:28.140+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:28.150+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.150+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.151+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2961.03it/s]
+[2025-09-28T08:26:28.153+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 716.55it/s] 
+[2025-09-28T08:26:28.153+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 885.19it/s]
+[2025-09-28T08:26:28.155+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 543.91it/s]
+[2025-09-28T08:26:28.206+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 88.54it/s] 
+[2025-09-28T08:26:28.208+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 85.48it/s]
+[2025-09-28T08:26:28.255+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.25it/s]
+[2025-09-28T08:26:28.255+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.25it/s]
+[2025-09-28T08:26:28.256+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.25it/s]
+[2025-09-28T08:26:28.257+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.25it/s]
+[2025-09-28T08:26:28.257+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.85it/s]
+[2025-09-28T08:26:28.259+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:28.268+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.268+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.269+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2761.23it/s]
+[2025-09-28T08:26:28.271+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 676.45it/s] 
+[2025-09-28T08:26:28.271+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 894.88it/s]
+[2025-09-28T08:26:28.273+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 551.86it/s]
+[2025-09-28T08:26:28.321+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 93.44it/s] 
+[2025-09-28T08:26:28.324+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 89.81it/s]
+[2025-09-28T08:26:28.373+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.23it/s]
+[2025-09-28T08:26:28.373+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.23it/s]
+[2025-09-28T08:26:28.374+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.23it/s]
+[2025-09-28T08:26:28.375+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 76.23it/s]
+[2025-09-28T08:26:28.375+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.63it/s]
+[2025-09-28T08:26:28.377+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:28.387+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.387+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.388+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 3360.82it/s]
+[2025-09-28T08:26:28.390+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 662.87it/s] 
+[2025-09-28T08:26:28.390+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 879.55it/s]
+[2025-09-28T08:26:28.393+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 544.17it/s]
+[2025-09-28T08:26:28.443+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 89.53it/s] 
+[2025-09-28T08:26:28.445+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 86.22it/s]
+[2025-09-28T08:26:28.495+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.44it/s]
+[2025-09-28T08:26:28.495+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.44it/s]
+[2025-09-28T08:26:28.496+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.44it/s]
+[2025-09-28T08:26:28.497+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.44it/s]
+[2025-09-28T08:26:28.497+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 72.79it/s]
+[2025-09-28T08:26:28.505+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:28.519+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.522+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.523+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1862.48it/s]
+[2025-09-28T08:26:28.526+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 507.54it/s] 
+[2025-09-28T08:26:28.526+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 657.59it/s]
+[2025-09-28T08:26:28.529+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 444.67it/s]
+[2025-09-28T08:26:28.592+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 71.66it/s] 
+[2025-09-28T08:26:28.596+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 67.40it/s]
+[2025-09-28T08:26:28.659+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.45it/s]
+[2025-09-28T08:26:28.659+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.45it/s]
+[2025-09-28T08:26:28.660+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.45it/s]
+[2025-09-28T08:26:28.661+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.45it/s]
+[2025-09-28T08:26:28.661+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 57.32it/s]
+[2025-09-28T08:26:28.664+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:28.673+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.673+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.674+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2066.67it/s]
+[2025-09-28T08:26:28.677+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 614.19it/s] 
+[2025-09-28T08:26:28.677+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 797.85it/s]
+[2025-09-28T08:26:28.679+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 493.14it/s]
+[2025-09-28T08:26:28.733+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 83.20it/s] 
+[2025-09-28T08:26:28.736+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 79.92it/s]
+[2025-09-28T08:26:28.782+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 73.49it/s]
+[2025-09-28T08:26:28.783+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 73.49it/s]
+[2025-09-28T08:26:28.784+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 73.49it/s]
+[2025-09-28T08:26:28.784+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 73.49it/s]
+[2025-09-28T08:26:28.785+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.99it/s]
+[2025-09-28T08:26:28.787+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:28.796+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.796+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.797+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2402.92it/s]
+[2025-09-28T08:26:28.800+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 635.65it/s] 
+[2025-09-28T08:26:28.800+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 816.38it/s]
+[2025-09-28T08:26:28.803+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 478.44it/s]
+[2025-09-28T08:26:28.851+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 91.42it/s] 
+[2025-09-28T08:26:28.853+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.88it/s]
+[2025-09-28T08:26:28.923+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 63.27it/s]
+[2025-09-28T08:26:28.924+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 63.27it/s]
+[2025-09-28T08:26:28.925+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 63.27it/s]
+[2025-09-28T08:26:28.925+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 63.27it/s]
+[2025-09-28T08:26:28.926+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.99it/s]
+[2025-09-28T08:26:28.928+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:28.937+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.937+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:28.938+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2746.76it/s]
+[2025-09-28T08:26:28.941+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 508.52it/s] 
+[2025-09-28T08:26:28.941+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 682.63it/s]
+[2025-09-28T08:26:28.944+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 407.02it/s]
+[2025-09-28T08:26:29.028+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 54.96it/s] 
+[2025-09-28T08:26:29.030+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 53.83it/s]
+[2025-09-28T08:26:29.087+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 53.27it/s]
+[2025-09-28T08:26:29.090+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 53.27it/s]
+[2025-09-28T08:26:29.091+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 53.27it/s]
+[2025-09-28T08:26:29.092+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 53.27it/s]
+[2025-09-28T08:26:29.093+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 51.40it/s]
+[2025-09-28T08:26:29.096+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:29.105+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.106+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.107+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2115.66it/s]
+[2025-09-28T08:26:29.109+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 640.25it/s] 
+[2025-09-28T08:26:29.109+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 802.12it/s]
+[2025-09-28T08:26:29.112+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 490.75it/s]
+[2025-09-28T08:26:29.169+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 79.64it/s] 
+[2025-09-28T08:26:29.171+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 76.27it/s]
+[2025-09-28T08:26:29.236+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.47it/s]
+[2025-09-28T08:26:29.237+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.47it/s]
+[2025-09-28T08:26:29.238+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.47it/s]
+[2025-09-28T08:26:29.238+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.47it/s]
+[2025-09-28T08:26:29.239+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 60.18it/s]
+[2025-09-28T08:26:29.241+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:29.249+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.250+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.251+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2599.51it/s]
+[2025-09-28T08:26:29.253+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 578.72it/s] 
+[2025-09-28T08:26:29.254+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 753.24it/s]
+[2025-09-28T08:26:29.256+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 477.13it/s]
+[2025-09-28T08:26:29.315+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 77.33it/s] 
+[2025-09-28T08:26:29.317+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 74.69it/s]
+[2025-09-28T08:26:29.364+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.03it/s]
+[2025-09-28T08:26:29.365+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.03it/s]
+[2025-09-28T08:26:29.366+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.03it/s]
+[2025-09-28T08:26:29.366+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.03it/s]
+[2025-09-28T08:26:29.366+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.59it/s]
+[2025-09-28T08:26:29.369+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:29.378+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.378+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.379+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2293.22it/s]
+[2025-09-28T08:26:29.382+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 626.76it/s] 
+[2025-09-28T08:26:29.382+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 805.82it/s]
+[2025-09-28T08:26:29.384+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 485.71it/s]
+[2025-09-28T08:26:29.433+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 90.89it/s] 
+[2025-09-28T08:26:29.435+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.49it/s]
+[2025-09-28T08:26:29.484+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 75.80it/s]
+[2025-09-28T08:26:29.484+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 75.80it/s]
+[2025-09-28T08:26:29.486+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 75.80it/s]
+[2025-09-28T08:26:29.486+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 75.80it/s]
+[2025-09-28T08:26:29.486+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 74.18it/s]
+[2025-09-28T08:26:29.489+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:29.500+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.500+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.501+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2745.86it/s]
+[2025-09-28T08:26:29.504+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 537.80it/s] 
+[2025-09-28T08:26:29.504+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 722.99it/s]
+[2025-09-28T08:26:29.507+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 398.98it/s]
+[2025-09-28T08:26:29.562+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 80.06it/s] 
+[2025-09-28T08:26:29.565+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 76.94it/s]
+[2025-09-28T08:26:29.767+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 29.98it/s]
+[2025-09-28T08:26:29.768+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 29.98it/s]
+[2025-09-28T08:26:29.769+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 29.98it/s]
+[2025-09-28T08:26:29.770+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 29.98it/s]
+[2025-09-28T08:26:29.770+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 29.58it/s]
+[2025-09-28T08:26:29.774+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:29.791+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.791+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:29.793+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1418.43it/s]
+[2025-09-28T08:26:29.798+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 317.09it/s] 
+[2025-09-28T08:26:29.798+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 419.99it/s]
+[2025-09-28T08:26:29.803+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 254.02it/s]
+[2025-09-28T08:26:29.937+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 34.31it/s] 
+[2025-09-28T08:26:29.938+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 34.31it/s]
+[2025-09-28T08:26:29.942+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 34.31it/s]
+[2025-09-28T08:26:30.007+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 34.31it/s]
+[2025-09-28T08:26:30.009+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 34.31it/s]
+[2025-09-28T08:26:30.010+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 34.31it/s]
+[2025-09-28T08:26:30.010+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 36.57it/s]
+[2025-09-28T08:26:30.014+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:30.032+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.033+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.035+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 803.97it/s]
+[2025-09-28T08:26:30.039+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 287.41it/s]
+[2025-09-28T08:26:30.040+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 377.71it/s]
+[2025-09-28T08:26:30.044+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 256.86it/s]
+[2025-09-28T08:26:30.097+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 77.63it/s] 
+[2025-09-28T08:26:30.100+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 73.99it/s]
+[2025-09-28T08:26:30.166+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.90it/s]
+[2025-09-28T08:26:30.167+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.90it/s]
+[2025-09-28T08:26:30.168+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.90it/s]
+[2025-09-28T08:26:30.168+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.90it/s]
+[2025-09-28T08:26:30.168+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.83it/s]
+[2025-09-28T08:26:30.171+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:30.187+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.188+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.189+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1580.97it/s]
+[2025-09-28T08:26:30.192+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 439.63it/s] 
+[2025-09-28T08:26:30.193+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 577.04it/s]
+[2025-09-28T08:26:30.198+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 301.78it/s]
+[2025-09-28T08:26:30.279+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 54.75it/s] 
+[2025-09-28T08:26:30.283+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 52.43it/s]
+[2025-09-28T08:26:30.387+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 40.17it/s]
+[2025-09-28T08:26:30.388+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 40.17it/s]
+[2025-09-28T08:26:30.389+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 40.17it/s]
+[2025-09-28T08:26:30.389+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 40.17it/s]
+[2025-09-28T08:26:30.389+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 39.65it/s]
+[2025-09-28T08:26:30.392+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:30.424+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.425+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.426+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1533.29it/s]
+[2025-09-28T08:26:30.429+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 489.90it/s] 
+[2025-09-28T08:26:30.430+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 607.72it/s]
+[2025-09-28T08:26:30.434+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 318.36it/s]
+[2025-09-28T08:26:30.503+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 63.79it/s] 
+[2025-09-28T08:26:30.505+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 62.17it/s]
+[2025-09-28T08:26:30.558+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 60.13it/s]
+[2025-09-28T08:26:30.558+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 60.13it/s]
+[2025-09-28T08:26:30.560+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 60.13it/s]
+[2025-09-28T08:26:30.560+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 60.13it/s]
+[2025-09-28T08:26:30.560+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.97it/s]
+[2025-09-28T08:26:30.562+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:30.572+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.572+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.573+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2502.57it/s]
+[2025-09-28T08:26:30.575+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 644.14it/s] 
+[2025-09-28T08:26:30.576+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 854.18it/s]
+[2025-09-28T08:26:30.578+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 489.82it/s]
+[2025-09-28T08:26:30.631+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 85.29it/s] 
+[2025-09-28T08:26:30.633+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 82.35it/s]
+[2025-09-28T08:26:30.691+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.20it/s]
+[2025-09-28T08:26:30.692+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.20it/s]
+[2025-09-28T08:26:30.693+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.20it/s]
+[2025-09-28T08:26:30.693+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.20it/s]
+[2025-09-28T08:26:30.693+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 65.97it/s]
+[2025-09-28T08:26:30.695+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:30.705+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.705+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.706+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2405.68it/s]
+[2025-09-28T08:26:30.708+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 586.33it/s] 
+[2025-09-28T08:26:30.709+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 779.51it/s]
+[2025-09-28T08:26:30.711+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 476.79it/s]
+[2025-09-28T08:26:30.770+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 77.16it/s] 
+[2025-09-28T08:26:30.773+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 73.41it/s]
+[2025-09-28T08:26:30.832+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.78it/s]
+[2025-09-28T08:26:30.833+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.78it/s]
+[2025-09-28T08:26:30.834+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.78it/s]
+[2025-09-28T08:26:30.834+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.78it/s]
+[2025-09-28T08:26:30.835+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.76it/s]
+[2025-09-28T08:26:30.837+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:30.846+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.847+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.847+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2596.29it/s]
+[2025-09-28T08:26:30.850+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 648.72it/s] 
+[2025-09-28T08:26:30.850+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 853.83it/s]
+[2025-09-28T08:26:30.852+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 535.19it/s]
+[2025-09-28T08:26:30.913+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 75.59it/s] 
+[2025-09-28T08:26:30.917+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 71.38it/s]
+[2025-09-28T08:26:30.975+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.15it/s]
+[2025-09-28T08:26:30.976+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.15it/s]
+[2025-09-28T08:26:30.977+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.15it/s]
+[2025-09-28T08:26:30.977+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 62.15it/s]
+[2025-09-28T08:26:30.978+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.09it/s]
+[2025-09-28T08:26:30.980+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:30.990+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.990+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:30.991+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2628.83it/s]
+[2025-09-28T08:26:30.993+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 669.27it/s] 
+[2025-09-28T08:26:30.994+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 851.00it/s]
+[2025-09-28T08:26:30.996+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 523.42it/s]
+[2025-09-28T08:26:31.056+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 75.76it/s] 
+[2025-09-28T08:26:31.058+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 73.73it/s]
+[2025-09-28T08:26:31.109+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.33it/s]
+[2025-09-28T08:26:31.110+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.33it/s]
+[2025-09-28T08:26:31.111+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.33it/s]
+[2025-09-28T08:26:31.112+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.33it/s]
+[2025-09-28T08:26:31.112+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 65.41it/s]
+[2025-09-28T08:26:31.116+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:31.131+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.132+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.133+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1483.66it/s]
+[2025-09-28T08:26:31.138+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 347.92it/s] 
+[2025-09-28T08:26:31.138+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 484.31it/s]
+[2025-09-28T08:26:31.140+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 371.19it/s]
+[2025-09-28T08:26:31.195+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 79.88it/s] 
+[2025-09-28T08:26:31.197+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 77.00it/s]
+[2025-09-28T08:26:31.280+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 54.37it/s]
+[2025-09-28T08:26:31.283+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 54.37it/s]
+[2025-09-28T08:26:31.289+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 54.37it/s]
+[2025-09-28T08:26:31.290+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 54.37it/s]
+[2025-09-28T08:26:31.290+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 50.65it/s]
+[2025-09-28T08:26:31.292+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:31.302+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.303+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.304+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2774.93it/s]
+[2025-09-28T08:26:31.306+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 704.81it/s] 
+[2025-09-28T08:26:31.306+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 919.20it/s]
+[2025-09-28T08:26:31.308+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 585.25it/s]
+[2025-09-28T08:26:31.371+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 72.95it/s] 
+[2025-09-28T08:26:31.373+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 70.86it/s]
+[2025-09-28T08:26:31.441+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.04it/s]
+[2025-09-28T08:26:31.441+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.04it/s]
+[2025-09-28T08:26:31.443+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.04it/s]
+[2025-09-28T08:26:31.443+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.04it/s]
+[2025-09-28T08:26:31.443+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 56.95it/s]
+[2025-09-28T08:26:31.447+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:31.459+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.459+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.460+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2470.14it/s]
+[2025-09-28T08:26:31.465+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 328.82it/s] 
+[2025-09-28T08:26:31.466+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 425.92it/s]
+[2025-09-28T08:26:31.470+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 268.48it/s]
+[2025-09-28T08:26:31.561+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 49.12it/s] 
+[2025-09-28T08:26:31.562+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 49.12it/s]
+[2025-09-28T08:26:31.565+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 49.12it/s]
+[2025-09-28T08:26:31.628+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 49.12it/s]
+[2025-09-28T08:26:31.630+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 49.12it/s]
+[2025-09-28T08:26:31.630+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 49.12it/s]
+[2025-09-28T08:26:31.631+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 46.70it/s]
+[2025-09-28T08:26:31.634+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:31.646+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.647+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.648+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2105.57it/s]
+[2025-09-28T08:26:31.650+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 624.62it/s] 
+[2025-09-28T08:26:31.650+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 851.81it/s]
+[2025-09-28T08:26:31.652+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 567.95it/s]
+[2025-09-28T08:26:31.713+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 76.02it/s] 
+[2025-09-28T08:26:31.717+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 71.58it/s]
+[2025-09-28T08:26:31.783+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.07it/s]
+[2025-09-28T08:26:31.784+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.07it/s]
+[2025-09-28T08:26:31.785+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.07it/s]
+[2025-09-28T08:26:31.785+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.07it/s]
+[2025-09-28T08:26:31.785+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 57.87it/s]
+[2025-09-28T08:26:31.788+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:31.798+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.798+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.799+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2638.76it/s]
+[2025-09-28T08:26:31.801+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 717.34it/s] 
+[2025-09-28T08:26:31.801+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 957.17it/s]
+[2025-09-28T08:26:31.803+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 608.11it/s]
+[2025-09-28T08:26:31.861+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 79.77it/s] 
+[2025-09-28T08:26:31.863+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 77.48it/s]
+[2025-09-28T08:26:31.932+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.81it/s]
+[2025-09-28T08:26:31.932+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.81it/s]
+[2025-09-28T08:26:31.933+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.81it/s]
+[2025-09-28T08:26:31.933+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 59.81it/s]
+[2025-09-28T08:26:31.934+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 58.77it/s]
+[2025-09-28T08:26:31.937+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:31.952+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.953+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:31.954+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1731.75it/s]
+[2025-09-28T08:26:31.957+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 449.86it/s] 
+[2025-09-28T08:26:31.958+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 601.94it/s]
+[2025-09-28T08:26:31.960+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 420.50it/s]
+[2025-09-28T08:26:32.011+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 86.23it/s] 
+[2025-09-28T08:26:32.013+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 83.02it/s]
+[2025-09-28T08:26:32.068+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.59it/s]
+[2025-09-28T08:26:32.068+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.59it/s]
+[2025-09-28T08:26:32.069+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.59it/s]
+[2025-09-28T08:26:32.070+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 69.59it/s]
+[2025-09-28T08:26:32.070+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.19it/s]
+[2025-09-28T08:26:32.072+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:32.082+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.082+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.083+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2135.59it/s]
+[2025-09-28T08:26:32.085+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 649.37it/s] 
+[2025-09-28T08:26:32.086+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 846.37it/s]
+[2025-09-28T08:26:32.088+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 536.58it/s]
+[2025-09-28T08:26:32.139+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 87.62it/s] 
+[2025-09-28T08:26:32.141+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 84.90it/s]
+[2025-09-28T08:26:32.196+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.24it/s]
+[2025-09-28T08:26:32.197+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.24it/s]
+[2025-09-28T08:26:32.198+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.24it/s]
+[2025-09-28T08:26:32.198+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.24it/s]
+[2025-09-28T08:26:32.199+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.82it/s]
+[2025-09-28T08:26:32.201+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:32.210+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.210+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.211+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2676.65it/s]
+[2025-09-28T08:26:32.213+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 660.68it/s] 
+[2025-09-28T08:26:32.214+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 823.60it/s]
+[2025-09-28T08:26:32.216+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 512.81it/s]
+[2025-09-28T08:26:32.267+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 88.86it/s] 
+[2025-09-28T08:26:32.270+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 84.27it/s]
+[2025-09-28T08:26:32.322+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.93it/s]
+[2025-09-28T08:26:32.322+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.93it/s]
+[2025-09-28T08:26:32.323+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.93it/s]
+[2025-09-28T08:26:32.324+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 71.93it/s]
+[2025-09-28T08:26:32.324+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 70.39it/s]
+[2025-09-28T08:26:32.326+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:32.335+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.335+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.336+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 3109.19it/s]
+[2025-09-28T08:26:32.338+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 753.36it/s] 
+[2025-09-28T08:26:32.338+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 1014.59it/s]
+[2025-09-28T08:26:32.340+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 634.44it/s] 
+[2025-09-28T08:26:32.396+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 81.46it/s] 
+[2025-09-28T08:26:32.399+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 78.76it/s]
+[2025-09-28T08:26:32.465+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.72it/s]
+[2025-09-28T08:26:32.465+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.72it/s]
+[2025-09-28T08:26:32.467+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.72it/s]
+[2025-09-28T08:26:32.467+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 61.72it/s]
+[2025-09-28T08:26:32.468+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 60.34it/s]
+[2025-09-28T08:26:32.470+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:32.479+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.480+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.481+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2060.07it/s]
+[2025-09-28T08:26:32.483+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 556.79it/s] 
+[2025-09-28T08:26:32.484+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 720.75it/s]
+[2025-09-28T08:26:32.486+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 482.10it/s]
+[2025-09-28T08:26:32.542+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 81.03it/s] 
+[2025-09-28T08:26:32.545+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 76.53it/s]
+[2025-09-28T08:26:32.598+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.79it/s]
+[2025-09-28T08:26:32.599+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.79it/s]
+[2025-09-28T08:26:32.600+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.79it/s]
+[2025-09-28T08:26:32.600+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 67.79it/s]
+[2025-09-28T08:26:32.600+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 66.21it/s]
+[2025-09-28T08:26:32.603+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1481: UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+  warnings.warn(
+
+[2025-09-28T08:26:32.611+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.612+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-28T08:26:32.612+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2394.01it/s]
+[2025-09-28T08:26:32.614+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 645.63it/s] 
+[2025-09-28T08:26:32.615+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 855.92it/s]
+[2025-09-28T08:26:32.617+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 508.87it/s]
+[2025-09-28T08:26:32.671+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 84.44it/s] 
+[2025-09-28T08:26:32.673+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 81.60it/s]
+[2025-09-28T08:26:32.729+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.18it/s]
+[2025-09-28T08:26:32.729+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.18it/s]
+[2025-09-28T08:26:32.731+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.18it/s]
+[2025-09-28T08:26:32.731+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 68.18it/s]
+[2025-09-28T08:26:32.731+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 66.79it/s]
+[2025-09-28T08:26:32.735+0000] {validator.py:1496} INFO - 	58 expectation(s) included in expectation_suite.
+[2025-09-28T08:26:32.743+0000] {validator.py:1496} INFO - 	58 expectation(s) included in expectation_suite.
+[2025-09-28T08:26:33.242+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/280 [00:00<?, ?it/s]
+[2025-09-28T08:26:33.243+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   0%|          | 0/280 [00:00<?, ?it/s]
+[2025-09-28T08:26:33.244+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   1%|          | 2/280 [00:00<00:00, 1827.98it/s]
+[2025-09-28T08:26:33.356+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   1%|          | 2/280 [00:00<00:15, 17.64it/s]  
+[2025-09-28T08:26:33.357+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   1%|          | 2/280 [00:00<00:15, 17.64it/s]
+[2025-09-28T08:26:33.357+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   1%|1         | 3/280 [00:00<00:15, 17.64it/s]
+[2025-09-28T08:26:33.462+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:   1%|1         | 3/280 [00:00<00:15, 17.64it/s]
+[2025-09-28T08:26:36.446+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  41%|####      | 114/280 [00:03<00:04, 35.78it/s]
+[2025-09-28T08:26:36.447+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  41%|####      | 114/280 [00:03<00:04, 35.78it/s]
+[2025-09-28T08:26:36.529+0000] {logging_mixin.py:188} WARNING - Calculating Metrics:  41%|####      | 114/280 [00:03<00:04, 35.78it/s]
+[2025-09-28T08:26:39.366+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 280/280 [00:06<00:00, 47.76it/s]
+[2025-09-28T08:26:39.368+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 280/280 [00:06<00:00, 47.76it/s]
+[2025-09-28T08:26:39.402+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 280/280 [00:06<00:00, 47.76it/s]
+[2025-09-28T08:26:39.402+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 280/280 [00:06<00:00, 47.76it/s]
+[2025-09-28T08:26:39.403+0000] {logging_mixin.py:188} WARNING - Calculating Metrics: 100%|##########| 280/280 [00:06<00:00, 45.46it/s]
+[2025-09-28T08:26:39.487+0000] {logging_mixin.py:188} INFO - Validation success: True
+[2025-09-28T08:26:39.487+0000] {logging_mixin.py:188} INFO - Validation statistics: {'evaluated_expectations': 58, 'successful_expectations': 58, 'unsuccessful_expectations': 0, 'success_percent': 100.0}
+[2025-09-28T08:26:39.487+0000] {logging_mixin.py:188} INFO - 
+Detailed Expectation Results:
+[2025-09-28T08:26:39.488+0000] {logging_mixin.py:188} INFO - Expectation 1: expect_table_row_count_to_be_between
+[2025-09-28T08:26:39.488+0000] {logging_mixin.py:188} INFO - Kwargs: {'min_value': 1, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.488+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.488+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.488+0000] {logging_mixin.py:188} INFO - Expectation 2: expect_table_column_count_to_equal
+[2025-09-28T08:26:39.488+0000] {logging_mixin.py:188} INFO - Kwargs: {'value': 55, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.488+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.489+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.489+0000] {logging_mixin.py:188} INFO - Expectation 3: expect_column_values_to_not_be_null
+[2025-09-28T08:26:39.489+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Cover_Type', 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.489+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.489+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.490+0000] {logging_mixin.py:188} INFO - Expectation 4: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.490+0000] {logging_mixin.py:188} INFO - Kwargs: {'value_set': [1, 2, 3, 4, 5, 6, 7], 'column': 'Cover_Type', 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.490+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.490+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.490+0000] {logging_mixin.py:188} INFO - Expectation 5: expect_column_values_to_be_between
+[2025-09-28T08:26:39.490+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Elevation', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.490+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.491+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.491+0000] {logging_mixin.py:188} INFO - Expectation 6: expect_column_values_to_be_between
+[2025-09-28T08:26:39.491+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Aspect', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.491+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.491+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.491+0000] {logging_mixin.py:188} INFO - Expectation 7: expect_column_values_to_be_between
+[2025-09-28T08:26:39.491+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Slope', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.491+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.492+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.492+0000] {logging_mixin.py:188} INFO - Expectation 8: expect_column_values_to_be_between
+[2025-09-28T08:26:39.492+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Horizontal_Distance_To_Hydrology', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.492+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.492+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.492+0000] {logging_mixin.py:188} INFO - Expectation 9: expect_column_values_to_be_between
+[2025-09-28T08:26:39.492+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Vertical_Distance_To_Hydrology', 'min_value': -9999, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.492+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.493+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.493+0000] {logging_mixin.py:188} INFO - Expectation 10: expect_column_values_to_be_between
+[2025-09-28T08:26:39.493+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Horizontal_Distance_To_Roadways', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.493+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.493+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.493+0000] {logging_mixin.py:188} INFO - Expectation 11: expect_column_values_to_be_between
+[2025-09-28T08:26:39.493+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Hillshade_9am', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.493+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.494+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - Expectation 12: expect_column_values_to_be_between
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Hillshade_Noon', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - Expectation 13: expect_column_values_to_be_between
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Hillshade_3pm', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.497+0000] {logging_mixin.py:188} INFO - Expectation 14: expect_column_values_to_be_between
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Horizontal_Distance_To_Fire_Points', 'min_value': 0, 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - Expectation 15: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Wilderness_Area1', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - Expectation 16: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Wilderness_Area2', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.498+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - Expectation 17: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Wilderness_Area3', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - Expectation 18: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Wilderness_Area4', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - Expectation 19: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.499+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type1', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - Expectation 20: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type2', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - Expectation 21: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type3', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.500+0000] {logging_mixin.py:188} INFO - Expectation 22: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type4', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - Expectation 23: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type5', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - Expectation 24: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.501+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type6', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - Expectation 25: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type7', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - Expectation 26: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type8', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.502+0000] {logging_mixin.py:188} INFO - Expectation 27: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type9', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Expectation 28: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type10', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Expectation 29: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type11', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Expectation 30: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type12', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.503+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Expectation 31: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type13', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Expectation 32: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type14', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Expectation 33: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type15', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Expectation 34: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type16', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.504+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Expectation 35: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type17', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Expectation 36: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type18', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Expectation 37: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type19', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Expectation 38: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type20', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.505+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Expectation 39: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type21', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Expectation 40: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type22', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Expectation 41: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type23', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Expectation 42: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type24', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.506+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.507+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.507+0000] {logging_mixin.py:188} INFO - Expectation 43: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.507+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type25', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.507+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.507+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.507+0000] {logging_mixin.py:188} INFO - Expectation 44: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.507+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type26', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.507+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Expectation 45: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type27', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Expectation 46: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type28', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Expectation 47: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type29', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.508+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Expectation 48: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type30', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Expectation 49: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type31', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Expectation 50: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type32', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Expectation 51: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.509+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type33', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - Expectation 52: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type34', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - Expectation 53: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type35', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.510+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Expectation 54: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type36', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Expectation 55: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type37', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Expectation 56: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type38', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.511+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - Expectation 57: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type39', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - Expectation 58: expect_column_values_to_be_in_set
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - Kwargs: {'column': 'Soil_Type40', 'value_set': [0, 1], 'batch_id': '200915f86f6eba7a01e57f5d4cd5ae4b'}
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - Success: True
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - --------------------------------------------------------------------------------
+[2025-09-28T08:26:39.513+0000] {logging_mixin.py:188} INFO - {'success': True, 'statistics': {'evaluated_expectations': 58, 'successful_expectations': 58, 'unsuccessful_expectations': 0, 'success_percent': 100.0}}
+[2025-09-28T08:26:39.514+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-09-28T08:26:39.515+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-28T08:26:39.522+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_ingestion.validate_greatexpectations, run_id=manual__2025-09-28T08:21:21.853574+00:00, execution_date=20250928T082121, start_date=20250928T082617, end_date=20250928T082639
+[2025-09-28T08:26:39.593+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-28T08:26:39.625+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-28T08:26:39.637+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

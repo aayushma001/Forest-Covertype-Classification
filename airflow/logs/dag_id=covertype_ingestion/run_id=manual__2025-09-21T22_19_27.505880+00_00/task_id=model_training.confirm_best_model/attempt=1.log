@@ -1,0 +1,39 @@
+[2025-09-21T22:26:20.531+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-21T22:26:20.546+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.confirm_best_model manual__2025-09-21T22:19:27.505880+00:00 [queued]>
+[2025-09-21T22:26:20.554+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.confirm_best_model manual__2025-09-21T22:19:27.505880+00:00 [queued]>
+[2025-09-21T22:26:20.554+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-21T22:26:20.575+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): model_training.confirm_best_model> on 2025-09-21 22:19:27.505880+00:00
+[2025-09-21T22:26:20.584+0000] {standard_task_runner.py:64} INFO - Started process 109129 to run task
+[2025-09-21T22:26:20.587+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'model_training.confirm_best_model', 'manual__2025-09-21T22:19:27.505880+00:00', '--job-id', '396', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpq6h5cv4a']
+[2025-09-21T22:26:20.588+0000] {standard_task_runner.py:91} INFO - Job 396: Subtask model_training.confirm_best_model
+[2025-09-21T22:26:20.634+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.model_training.confirm_best_model manual__2025-09-21T22:19:27.505880+00:00 [running]> on host Mlops
+[2025-09-21T22:26:20.705+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='model_training.confirm_best_model' AIRFLOW_CTX_EXECUTION_DATE='2025-09-21T22:19:27.505880+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-21T22:19:27.505880+00:00'
+[2025-09-21T22:26:20.706+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-21T22:26:20.706+0000] {ModelTraining.py:130} INFO - Best model confirmed at: /home/covertype/Covertype/airflow/dags/Models/best_model.pkl
+[2025-09-21T22:26:20.709+0000] {ModelTraining.py:34} WARNING - Redis connection failed on port 6383 (attempt 1/3): Error 111 connecting to localhost:6383. Connection refused.
+[2025-09-21T22:26:25.742+0000] {ModelTraining.py:34} WARNING - Redis connection failed on port 6383 (attempt 2/3): Error 111 connecting to localhost:6383. Connection refused.
+[2025-09-21T22:26:30.777+0000] {ModelTraining.py:34} WARNING - Redis connection failed on port 6383 (attempt 3/3): Error 111 connecting to localhost:6383. Connection refused.
+[2025-09-21T22:26:35.789+0000] {ModelTraining.py:143} ERROR - Error confirming model in Redis: Failed to connect to Redis on port 6383 after 3 attempts.
+[2025-09-21T22:26:35.790+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-21T22:26:35.793+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 136, in confirm_model
+    redis_conn = get_redis_connection(REDIS_CONFIRM_PORT)
+  File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 36, in get_redis_connection
+    raise ConnectionError(f"Failed to connect to Redis on port {port} after {retries} attempts.")
+ConnectionError: Failed to connect to Redis on port 6383 after 3 attempts.
+[2025-09-21T22:26:35.808+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=Covertype_Ingestion, task_id=model_training.confirm_best_model, run_id=manual__2025-09-21T22:19:27.505880+00:00, execution_date=20250921T221927, start_date=20250921T222620, end_date=20250921T222635
+[2025-09-21T22:26:35.889+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 396 for task model_training.confirm_best_model (Failed to connect to Redis on port 6383 after 3 attempts.; 109129)
+[2025-09-21T22:26:35.915+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-09-21T22:26:35.925+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-21T22:26:35.925+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

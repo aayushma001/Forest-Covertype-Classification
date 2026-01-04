@@ -1,0 +1,21 @@
+[2025-09-25T20:03:05.143+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-25T20:03:05.173+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-25T19:55:41.842269+00:00 [queued]>
+[2025-09-25T20:03:05.183+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-25T19:55:41.842269+00:00 [queued]>
+[2025-09-25T20:03:05.184+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-25T20:03:05.228+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_feature_selection.feature_selection_train> on 2025-09-25 19:55:41.842269+00:00
+[2025-09-25T20:03:05.274+0000] {standard_task_runner.py:64} INFO - Started process 162062 to run task
+[2025-09-25T20:03:05.291+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_feature_selection.feature_selection_train', 'manual__2025-09-25T19:55:41.842269+00:00', '--job-id', '527', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmp2mgvybzo']
+[2025-09-25T20:03:05.293+0000] {standard_task_runner.py:91} INFO - Job 527: Subtask data_feature_selection.feature_selection_train
+[2025-09-25T20:03:05.431+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-25T19:55:41.842269+00:00 [running]> on host Mlops
+[2025-09-25T20:03:05.571+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_feature_selection.feature_selection_train' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T19:55:41.842269+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T19:55:41.842269+00:00'
+[2025-09-25T20:03:05.573+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-25T20:03:05.615+0000] {logging_mixin.py:188} INFO - Loaded engineered data for split 'train' — Shape: (700, 60)
+[2025-09-25T20:03:05.616+0000] {logging_mixin.py:188} INFO - Starting feature selection for 'train'...
+[2025-09-25T20:03:05.642+0000] {logging_mixin.py:188} INFO - Feature selection complete for 'train' — Final shape: (700, 21)
+[2025-09-25T20:03:05.656+0000] {logging_mixin.py:188} INFO - Stored selected features in RedisFeatureSelection: DataSelected_train
+[2025-09-25T20:03:05.657+0000] {python.py:237} INFO - Done. Returned value was: done
+[2025-09-25T20:03:05.659+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-25T20:03:05.701+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_feature_selection.feature_selection_train, run_id=manual__2025-09-25T19:55:41.842269+00:00, execution_date=20250925T195541, start_date=20250925T200305, end_date=20250925T200305
+[2025-09-25T20:03:05.773+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-25T20:03:05.812+0000] {taskinstance.py:3503} INFO - 2 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T20:03:05.832+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

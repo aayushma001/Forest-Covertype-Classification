@@ -1,0 +1,82 @@
+[2025-09-25T15:24:54.987+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-25T15:24:55.032+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T11:56:10.148249+00:00 [queued]>
+[2025-09-25T15:24:55.054+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T11:56:10.148249+00:00 [queued]>
+[2025-09-25T15:24:55.055+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-25T15:24:55.099+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): model_training.train_and_select_best_model> on 2025-09-25 11:56:10.148249+00:00
+[2025-09-25T15:24:55.113+0000] {standard_task_runner.py:64} INFO - Started process 68165 to run task
+[2025-09-25T15:24:55.118+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'model_training.train_and_select_best_model', 'manual__2025-09-25T11:56:10.148249+00:00', '--job-id', '452', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmp33gbni_d']
+[2025-09-25T15:24:55.119+0000] {standard_task_runner.py:91} INFO - Job 452: Subtask model_training.train_and_select_best_model
+[2025-09-25T15:24:55.169+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T11:56:10.148249+00:00 [running]> on host Mlops
+[2025-09-25T15:24:55.247+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='model_training.train_and_select_best_model' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T11:56:10.148249+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T11:56:10.148249+00:00'
+[2025-09-25T15:24:55.248+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-25T15:24:55.263+0000] {ModelTraining.py:51} INFO - Loaded train split from Redis. Shape: (700, 21)
+[2025-09-25T15:24:55.276+0000] {ModelTraining.py:51} INFO - Loaded val split from Redis. Shape: (100, 19)
+[2025-09-25T15:25:02.020+0000] {logging_mixin.py:188} WARNING - 2025/09/25 15:25:02 WARNING mlflow.models.model: Input example should be provided to infer model signature if the model signature is not provided when logging the model.
+[2025-09-25T15:25:02.022+0000] {ModelTraining.py:102} INFO - Model: RandomForest, Best Params: {'max_depth': 20, 'n_estimators': 200}, Validation Accuracy: 0.8800
+[2025-09-25T15:25:02.026+0000] {ModelTraining.py:103} INFO - 
+              precision    recall  f1-score   support
+
+           1       0.79      0.65      0.71        23
+           2       0.87      0.95      0.91        58
+           5       1.00      0.95      0.97        19
+
+    accuracy                           0.88       100
+   macro avg       0.89      0.85      0.87       100
+weighted avg       0.88      0.88      0.88       100
+
+[2025-09-25T15:25:02.221+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/sklearn/linear_model/_logistic.py:444: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+[2025-09-25T15:25:04.203+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/_distutils_hack/__init__.py:16: UserWarning: Distutils was imported before Setuptools, but importing Setuptools also replaces the `distutils` module in `sys.modules`. This may lead to undesirable behaviors or errors. To avoid these issues, avoid using distutils directly, ensure that setuptools is installed in the traditional way (e.g. not an editable install), and/or make sure that setuptools is always imported before distutils.
+  warnings.warn(
+
+[2025-09-25T15:25:04.207+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/_distutils_hack/__init__.py:31: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+[2025-09-25T15:25:04.242+0000] {logging_mixin.py:188} WARNING - 2025/09/25 15:25:04 WARNING mlflow.models.model: Input example should be provided to infer model signature if the model signature is not provided when logging the model.
+[2025-09-25T15:25:04.242+0000] {ModelTraining.py:102} INFO - Model: LogisticRegression, Best Params: {'C': 0.1}, Validation Accuracy: 0.6100
+[2025-09-25T15:25:04.247+0000] {ModelTraining.py:103} INFO - 
+              precision    recall  f1-score   support
+
+           1       0.54      0.61      0.57        23
+           2       0.67      0.76      0.71        58
+           5       0.38      0.16      0.22        19
+
+    accuracy                           0.61       100
+   macro avg       0.53      0.51      0.50       100
+weighted avg       0.58      0.61      0.59       100
+
+[2025-09-25T15:25:14.129+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/_distutils_hack/__init__.py:16: UserWarning: Distutils was imported before Setuptools, but importing Setuptools also replaces the `distutils` module in `sys.modules`. This may lead to undesirable behaviors or errors. To avoid these issues, avoid using distutils directly, ensure that setuptools is installed in the traditional way (e.g. not an editable install), and/or make sure that setuptools is always imported before distutils.
+  warnings.warn(
+
+[2025-09-25T15:25:14.130+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/_distutils_hack/__init__.py:31: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+[2025-09-25T15:25:14.142+0000] {logging_mixin.py:188} WARNING - 2025/09/25 15:25:14 WARNING mlflow.models.model: Input example should be provided to infer model signature if the model signature is not provided when logging the model.
+[2025-09-25T15:25:14.144+0000] {ModelTraining.py:102} INFO - Model: GradientBoosting, Best Params: {'learning_rate': 0.05, 'max_depth': 5, 'n_estimators': 200}, Validation Accuracy: 0.8600
+[2025-09-25T15:25:14.147+0000] {ModelTraining.py:103} INFO - 
+              precision    recall  f1-score   support
+
+           1       0.78      0.61      0.68        23
+           2       0.84      0.93      0.89        58
+           5       1.00      0.95      0.97        19
+
+    accuracy                           0.86       100
+   macro avg       0.87      0.83      0.85       100
+weighted avg       0.86      0.86      0.86       100
+
+[2025-09-25T15:25:14.251+0000] {ModelTraining.py:113} INFO - Best model: RandomForest with accuracy 0.8800
+[2025-09-25T15:25:14.251+0000] {ModelTraining.py:114} INFO - Saved best model at /home/covertype/Covertype/airflow/dags/Models/best_model.pkl
+[2025-09-25T15:25:14.357+0000] {ModelTraining.py:126} INFO - Best tuned model stored in Redis under key: Best_Model_Binary
+[2025-09-25T15:25:14.360+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-09-25T15:25:14.361+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-25T15:25:14.366+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=model_training.train_and_select_best_model, run_id=manual__2025-09-25T11:56:10.148249+00:00, execution_date=20250925T115610, start_date=20250925T152455, end_date=20250925T152514
+[2025-09-25T15:25:14.444+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-25T15:25:14.460+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T15:25:14.474+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

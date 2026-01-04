@@ -1,0 +1,22 @@
+[2025-09-06T05:25:47.229+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-06T05:25:47.260+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covtype_DataIngestion.validate_csv scheduled__2025-09-05T00:00:00+00:00 [queued]>
+[2025-09-06T05:25:47.266+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covtype_DataIngestion.validate_csv scheduled__2025-09-05T00:00:00+00:00 [queued]>
+[2025-09-06T05:25:47.266+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-09-06T05:25:47.291+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): validate_csv> on 2025-09-05 00:00:00+00:00
+[2025-09-06T05:25:47.298+0000] {standard_task_runner.py:64} INFO - Started process 72872 to run task
+[2025-09-06T05:25:47.303+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covtype_DataIngestion', 'validate_csv', 'scheduled__2025-09-05T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpaajgty4b']
+[2025-09-06T05:25:47.306+0000] {standard_task_runner.py:91} INFO - Job 6: Subtask validate_csv
+[2025-09-06T05:25:47.388+0000] {task_command.py:426} INFO - Running <TaskInstance: Covtype_DataIngestion.validate_csv scheduled__2025-09-05T00:00:00+00:00 [running]> on host Mlops
+[2025-09-06T05:25:47.504+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='Aayushma.Katuwal@mail.bcu.ac.uk' AIRFLOW_CTX_DAG_OWNER='AAYUSHMA' AIRFLOW_CTX_DAG_ID='Covtype_DataIngestion' AIRFLOW_CTX_TASK_ID='validate_csv' AIRFLOW_CTX_EXECUTION_DATE='2025-09-05T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-05T00:00:00+00:00'
+[2025-09-06T05:25:47.507+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-06T05:25:47.508+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-09-06T05:25:47.510+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', '\n        awk -F\',\' \'{if (NF!=55) {print "Invalid row: " NR; exit 1}}\' ~/datasets/covtype.csv\n        echo "Schema validation passed"\n        ']
+[2025-09-06T05:25:47.526+0000] {subprocess.py:86} INFO - Output:
+[2025-09-06T05:25:47.532+0000] {subprocess.py:93} INFO - awk: cannot open "/home/covertype/datasets/covtype.csv" (No such file or directory)
+[2025-09-06T05:25:47.532+0000] {subprocess.py:93} INFO - Schema validation passed
+[2025-09-06T05:25:47.532+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-09-06T05:25:47.533+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-06T05:25:47.562+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covtype_DataIngestion, task_id=validate_csv, run_id=scheduled__2025-09-05T00:00:00+00:00, execution_date=20250905T000000, start_date=20250906T052547, end_date=20250906T052547
+[2025-09-06T05:25:47.617+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-06T05:25:47.675+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-06T05:25:47.705+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

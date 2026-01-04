@@ -1,0 +1,7 @@
+[2025-09-12T07:59:59.032+0000] {processor.py:161} INFO - Started process (PID=6565) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-09-12T07:59:59.034+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2025-09-12T07:59:59.037+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:59.037+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-09-12T07:59:59.046+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2025-09-12T07:59:59.071+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:59.070+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-12T07:59:59.083+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:59.083+0000] {dag.py:3947} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2025-09-12T07:59:59.145+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.125 seconds

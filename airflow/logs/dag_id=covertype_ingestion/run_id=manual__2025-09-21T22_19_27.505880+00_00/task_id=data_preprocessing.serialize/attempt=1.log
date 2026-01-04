@@ -1,0 +1,18 @@
+[2025-09-21T22:24:17.994+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-21T22:24:18.006+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.serialize manual__2025-09-21T22:19:27.505880+00:00 [queued]>
+[2025-09-21T22:24:18.012+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.serialize manual__2025-09-21T22:19:27.505880+00:00 [queued]>
+[2025-09-21T22:24:18.012+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-21T22:24:18.040+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_preprocessing.serialize> on 2025-09-21 22:19:27.505880+00:00
+[2025-09-21T22:24:18.051+0000] {standard_task_runner.py:64} INFO - Started process 108458 to run task
+[2025-09-21T22:24:18.054+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_preprocessing.serialize', 'manual__2025-09-21T22:19:27.505880+00:00', '--job-id', '384', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpghkaa6cy']
+[2025-09-21T22:24:18.055+0000] {standard_task_runner.py:91} INFO - Job 384: Subtask data_preprocessing.serialize
+[2025-09-21T22:24:18.109+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_preprocessing.serialize manual__2025-09-21T22:19:27.505880+00:00 [running]> on host Mlops
+[2025-09-21T22:24:18.173+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_preprocessing.serialize' AIRFLOW_CTX_EXECUTION_DATE='2025-09-21T22:19:27.505880+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-21T22:19:27.505880+00:00'
+[2025-09-21T22:24:18.174+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-21T22:24:18.270+0000] {logging_mixin.py:188} INFO - Serialized splits stored in Redis
+[2025-09-21T22:24:18.271+0000] {python.py:237} INFO - Done. Returned value was: done
+[2025-09-21T22:24:18.271+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-21T22:24:18.292+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_preprocessing.serialize, run_id=manual__2025-09-21T22:19:27.505880+00:00, execution_date=20250921T221927, start_date=20250921T222418, end_date=20250921T222418
+[2025-09-21T22:24:18.354+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-21T22:24:18.378+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-21T22:24:18.392+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

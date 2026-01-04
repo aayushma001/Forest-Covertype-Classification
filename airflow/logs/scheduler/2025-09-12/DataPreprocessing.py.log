@@ -1,0 +1,40 @@
+[2025-09-12T07:59:33.899+0000] {processor.py:161} INFO - Started process (PID=6521) to work on /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T07:59:33.902+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataPreprocessing.py for tasks to queue
+[2025-09-12T07:59:33.907+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:33.906+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T07:59:38.196+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T07:59:38.221+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataPreprocessing.py took 4.348 seconds
+[2025-09-12T08:00:54.493+0000] {processor.py:161} INFO - Started process (PID=6777) to work on /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:00:54.497+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataPreprocessing.py for tasks to queue
+[2025-09-12T08:00:54.500+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:54.499+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:00:56.059+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:00:56.073+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataPreprocessing.py took 1.593 seconds
+[2025-09-12T08:02:37.166+0000] {processor.py:161} INFO - Started process (PID=6837) to work on /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:02:37.171+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataPreprocessing.py for tasks to queue
+[2025-09-12T08:02:37.173+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:02:37.172+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:02:38.640+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:02:38.655+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataPreprocessing.py took 1.499 seconds
+[2025-09-12T08:04:50.790+0000] {processor.py:161} INFO - Started process (PID=6882) to work on /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:04:50.796+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataPreprocessing.py for tasks to queue
+[2025-09-12T08:04:50.798+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:04:50.797+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:04:52.725+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T08:04:52.749+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataPreprocessing.py took 1.983 seconds
+[2025-09-12T09:22:21.134+0000] {processor.py:161} INFO - Started process (PID=11998) to work on /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:22:21.148+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataPreprocessing.py for tasks to queue
+[2025-09-12T09:22:21.152+0000] {logging_mixin.py:188} INFO - [2025-09-12T09:22:21.152+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:22:24.128+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:22:24.147+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataPreprocessing.py took 3.028 seconds
+[2025-09-12T09:23:33.718+0000] {processor.py:161} INFO - Started process (PID=12484) to work on /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:23:33.720+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataPreprocessing.py for tasks to queue
+[2025-09-12T09:23:33.721+0000] {logging_mixin.py:188} INFO - [2025-09-12T09:23:33.721+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:23:34.685+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:23:34.692+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataPreprocessing.py took 0.983 seconds
+[2025-09-12T09:24:44.147+0000] {processor.py:161} INFO - Started process (PID=12847) to work on /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:24:44.149+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataPreprocessing.py for tasks to queue
+[2025-09-12T09:24:44.151+0000] {logging_mixin.py:188} INFO - [2025-09-12T09:24:44.150+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:24:45.202+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:24:45.210+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataPreprocessing.py took 1.069 seconds
+[2025-09-12T09:26:11.063+0000] {processor.py:161} INFO - Started process (PID=13252) to work on /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:26:11.066+0000] {processor.py:830} INFO - Processing file /home/covertype/Covertype/airflow/dags/DataPreprocessing.py for tasks to queue
+[2025-09-12T09:26:11.067+0000] {logging_mixin.py:188} INFO - [2025-09-12T09:26:11.066+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:26:12.043+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/Covertype/airflow/dags/DataPreprocessing.py
+[2025-09-12T09:26:12.051+0000] {processor.py:183} INFO - Processing /home/covertype/Covertype/airflow/dags/DataPreprocessing.py took 0.996 seconds

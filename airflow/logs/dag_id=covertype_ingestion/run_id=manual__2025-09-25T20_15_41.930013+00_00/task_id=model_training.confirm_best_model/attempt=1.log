@@ -1,0 +1,19 @@
+[2025-09-25T20:23:24.473+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-25T20:23:24.493+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.confirm_best_model manual__2025-09-25T20:15:41.930013+00:00 [queued]>
+[2025-09-25T20:23:24.503+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.confirm_best_model manual__2025-09-25T20:15:41.930013+00:00 [queued]>
+[2025-09-25T20:23:24.503+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-25T20:23:24.530+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): model_training.confirm_best_model> on 2025-09-25 20:15:41.930013+00:00
+[2025-09-25T20:23:24.544+0000] {standard_task_runner.py:64} INFO - Started process 169761 to run task
+[2025-09-25T20:23:24.554+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'model_training.confirm_best_model', 'manual__2025-09-25T20:15:41.930013+00:00', '--job-id', '548', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpwod3qoe1']
+[2025-09-25T20:23:24.555+0000] {standard_task_runner.py:91} INFO - Job 548: Subtask model_training.confirm_best_model
+[2025-09-25T20:23:24.612+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.model_training.confirm_best_model manual__2025-09-25T20:15:41.930013+00:00 [running]> on host Mlops
+[2025-09-25T20:23:24.698+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='model_training.confirm_best_model' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T20:15:41.930013+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T20:15:41.930013+00:00'
+[2025-09-25T20:23:24.699+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-25T20:23:24.700+0000] {ModelTraining.py:313} INFO - Best classical model confirmed at: /home/covertype/Covertype/airflow/dags/Models/best_model.pkl
+[2025-09-25T20:23:24.710+0000] {ModelTraining.py:323} INFO - Best model binary exists in Redis.
+[2025-09-25T20:23:24.712+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-09-25T20:23:24.712+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-25T20:23:24.719+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=model_training.confirm_best_model, run_id=manual__2025-09-25T20:15:41.930013+00:00, execution_date=20250925T201541, start_date=20250925T202324, end_date=20250925T202324
+[2025-09-25T20:23:24.768+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-25T20:23:24.791+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T20:23:24.792+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

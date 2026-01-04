@@ -1,0 +1,61 @@
+[2025-09-14T15:54:42.050+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-14T15:54:42.087+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-14T15:50:28.833598+00:00 [queued]>
+[2025-09-14T15:54:42.098+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-14T15:50:28.833598+00:00 [queued]>
+[2025-09-14T15:54:42.099+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-14T15:54:42.131+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_preprocessing.preprocess> on 2025-09-14 15:50:28.833598+00:00
+[2025-09-14T15:54:42.149+0000] {standard_task_runner.py:64} INFO - Started process 18810 to run task
+[2025-09-14T15:54:42.154+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_preprocessing.preprocess', 'manual__2025-09-14T15:50:28.833598+00:00', '--job-id', '175', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmp1ehwvx6t']
+[2025-09-14T15:54:42.156+0000] {standard_task_runner.py:91} INFO - Job 175: Subtask data_preprocessing.preprocess
+[2025-09-14T15:54:42.209+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-14T15:50:28.833598+00:00 [running]> on host Mlops
+[2025-09-14T15:54:42.314+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_preprocessing.preprocess' AIRFLOW_CTX_EXECUTION_DATE='2025-09-14T15:50:28.833598+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-14T15:50:28.833598+00:00'
+[2025-09-14T15:54:42.315+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-14T15:54:42.317+0000] {logging_mixin.py:188} INFO -  Connecting to MySQL...
+[2025-09-14T15:54:42.329+0000] {logging_mixin.py:188} INFO - MySQL engine created, querying now...
+[2025-09-14T15:54:42.454+0000] {logging_mixin.py:188} INFO -  Data extracted: (1000, 56)
+[2025-09-14T15:54:42.482+0000] {logging_mixin.py:188} INFO - Data cleaned (duplicates removed, missing Cover_Type dropped, numeric imputed).
+[2025-09-14T15:54:42.499+0000] {logging_mixin.py:188} INFO - Data split into train/val/test sets.
+[2025-09-14T15:54:42.500+0000] {python.py:237} INFO - Done. Returned value was: {'train':       Id  Elevation  Aspect  Slope  ...  Soil_Type38  Soil_Type39  Soil_Type40  Cover_Type
+88    89       2791      63     10  ...            0            0            0           2
+761  762       2942     170     12  ...            0            0            0           2
+816  817       2909      77     10  ...            0            0            0           2
+843  844       3025      96      7  ...            0            0            0           2
+159  160       2499      42     13  ...            0            0            0           2
+..   ...        ...     ...    ...  ...          ...          ...          ...         ...
+511  512       2953     120     13  ...            0            0            0           2
+521  522       2751     270      2  ...            0            0            0           1
+41    42       2570     346      2  ...            0            0            0           2
+327  328       2800      45     12  ...            0            0            0           1
+811  812       2926      67     12  ...            0            0            0           2
+
+[700 rows x 56 columns], 'val':       Id  Elevation  Aspect  Slope  ...  Soil_Type38  Soil_Type39  Soil_Type40  Cover_Type
+810  811       2976     252      3  ...            0            0            0           2
+176  177       2622      95     12  ...            0            0            0           2
+780  781       2935       7     16  ...            0            0            0           2
+533  534       2919     236      7  ...            0            0            0           2
+42    43       2533      71      9  ...            0            0            0           5
+..   ...        ...     ...    ...  ...          ...          ...          ...         ...
+250  251       2939     325      6  ...            0            0            0           2
+513  514       3014     338      8  ...            0            0            0           2
+826  827       3030      81     14  ...            0            0            0           1
+85    86       2860     358     17  ...            0            0            0           1
+102  103       2676      42     11  ...            0            0            0           2
+
+[100 rows x 56 columns], 'test':       Id  Elevation  Aspect  Slope  ...  Soil_Type38  Soil_Type39  Soil_Type40  Cover_Type
+421  422       3060      45     13  ...            0            0            0           1
+478  479       3014       5     31  ...            0            0            0           1
+408  409       3004     141     13  ...            0            0            0           2
+599  600       2794     179     20  ...            0            0            0           2
+995  996       2982      10     18  ...            0            0            0           1
+..   ...        ...     ...    ...  ...          ...          ...          ...         ...
+786  787       2719       6      5  ...            0            0            0           1
+818  819       2780     357     14  ...            0            0            0           2
+857  858       3008     356     16  ...            0            0            0           1
+16    17       2610     259      1  ...            0            0            0           5
+591  592       2952     281      5  ...            0            0            0           2
+
+[200 rows x 56 columns]}
+[2025-09-14T15:54:42.662+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-14T15:54:42.737+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_preprocessing.preprocess, run_id=manual__2025-09-14T15:50:28.833598+00:00, execution_date=20250914T155028, start_date=20250914T155442, end_date=20250914T155442
+[2025-09-14T15:54:42.792+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-14T15:54:42.818+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-14T15:54:42.837+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

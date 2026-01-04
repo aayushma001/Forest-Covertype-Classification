@@ -1,0 +1,7 @@
+[2025-09-12T08:00:08.105+0000] {processor.py:161} INFO - Started process (PID=6575) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-09-12T08:00:08.106+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py for tasks to queue
+[2025-09-12T08:00:08.109+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:08.109+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-09-12T08:00:08.118+0000] {processor.py:840} INFO - DAG(s) 'example_setup_teardown_taskflow' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py
+[2025-09-12T08:00:08.145+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:08.145+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-12T08:00:08.163+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:08.163+0000] {dag.py:3947} INFO - Setting next_dagrun for example_setup_teardown_taskflow to 2025-09-11 00:00:00+00:00, run_after=2025-09-12 00:00:00+00:00
+[2025-09-12T08:00:08.218+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_setup_teardown_taskflow.py took 0.121 seconds

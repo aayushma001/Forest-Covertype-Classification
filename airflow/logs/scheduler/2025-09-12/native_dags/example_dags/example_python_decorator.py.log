@@ -1,0 +1,8 @@
+[2025-09-12T08:00:14.142+0000] {processor.py:161} INFO - Started process (PID=6581) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_decorator.py
+[2025-09-12T08:00:14.143+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2025-09-12T08:00:14.145+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:14.145+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_decorator.py
+[2025-09-12T08:00:14.155+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:14.155+0000] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-12T08:00:14.156+0000] {processor.py:840} INFO - DAG(s) 'example_python_decorator' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_decorator.py
+[2025-09-12T08:00:14.177+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:14.177+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-12T08:00:14.189+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:14.188+0000] {dag.py:3947} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2025-09-12T08:00:14.224+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_decorator.py took 0.091 seconds

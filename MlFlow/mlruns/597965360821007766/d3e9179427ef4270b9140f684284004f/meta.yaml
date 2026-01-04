@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/597965360821007766/d3e9179427ef4270b9140f684284004f/artifacts
+end_time: 1759048173649
+entry_point_name: ''
+experiment_id: '597965360821007766'
+lifecycle_stage: active
+run_id: d3e9179427ef4270b9140f684284004f
+run_name: Airflow_Run
+run_uuid: d3e9179427ef4270b9140f684284004f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759048149863
+status: 3
+tags: []
+user_id: covertype

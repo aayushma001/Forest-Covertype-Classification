@@ -1,0 +1,336 @@
+[2025-09-25T20:58:53.356+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-25T20:58:53.396+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_eda.perform_eda manual__2025-09-25T20:49:12.084877+00:00 [queued]>
+[2025-09-25T20:58:53.428+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_eda.perform_eda manual__2025-09-25T20:49:12.084877+00:00 [queued]>
+[2025-09-25T20:58:53.429+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-25T20:58:53.513+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_eda.perform_eda> on 2025-09-25 20:49:12.084877+00:00
+[2025-09-25T20:58:53.548+0000] {standard_task_runner.py:64} INFO - Started process 180346 to run task
+[2025-09-25T20:58:53.559+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_eda.perform_eda', 'manual__2025-09-25T20:49:12.084877+00:00', '--job-id', '555', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpa7m_vndm']
+[2025-09-25T20:58:53.560+0000] {standard_task_runner.py:91} INFO - Job 555: Subtask data_eda.perform_eda
+[2025-09-25T20:58:53.674+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_eda.perform_eda manual__2025-09-25T20:49:12.084877+00:00 [running]> on host Mlops
+[2025-09-25T20:58:53.869+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_eda.perform_eda' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T20:49:12.084877+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T20:49:12.084877+00:00'
+[2025-09-25T20:58:53.881+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-25T20:58:53.975+0000] {logging_mixin.py:188} INFO - Loaded train split from Redis. Shape: (700, 56)
+[2025-09-25T20:58:53.977+0000] {logging_mixin.py:188} INFO - 
+Data Info:
+[2025-09-25T20:58:54.001+0000] {logging_mixin.py:188} INFO - <class 'pandas.core.frame.DataFrame'>
+Index: 700 entries, 88 to 811
+Data columns (total 56 columns):
+ #   Column                              Non-Null Count  Dtype
+---  ------                              --------------  -----
+ 0   Id                                  700 non-null    int64
+ 1   Elevation                           700 non-null    int64
+ 2   Aspect                              700 non-null    int64
+ 3   Slope                               700 non-null    int64
+ 4   Horizontal_Distance_To_Hydrology    700 non-null    int64
+ 5   Vertical_Distance_To_Hydrology      700 non-null    int64
+ 6   Horizontal_Distance_To_Roadways     700 non-null    int64
+ 7   Hillshade_9am                       700 non-null    int64
+ 8   Hillshade_Noon                      700 non-null    int64
+ 9   Hillshade_3pm                       700 non-null    int64
+ 10  Horizontal_Distance_To_Fire_Points  700 non-null    int64
+ 11  Wilderness_Area1                    700 non-null    int64
+ 12  Wilderness_Area2                    700 non-null    int64
+ 13  Wilderness_Area3                    700 non-null    int64
+ 14  Wilderness_Area4                    700 non-null    int64
+ 15  Soil_Type1                          700 non-null    int64
+ 16  Soil_Type2                          700 non-null    int64
+ 17  Soil_Type3                          700 non-null    int64
+ 18  Soil_Type4                          700 non-null    int64
+ 19  Soil_Type5                          700 non-null    int64
+ 20  Soil_Type6                          700 non-null    int64
+ 21  Soil_Type7                          700 non-null    int64
+ 22  Soil_Type8                          700 non-null    int64
+ 23  Soil_Type9                          700 non-null    int64
+ 24  Soil_Type10                         700 non-null    int64
+ 25  Soil_Type11                         700 non-null    int64
+ 26  Soil_Type12                         700 non-null    int64
+ 27  Soil_Type13                         700 non-null    int64
+ 28  Soil_Type14                         700 non-null    int64
+ 29  Soil_Type15                         700 non-null    int64
+ 30  Soil_Type16                         700 non-null    int64
+ 31  Soil_Type17                         700 non-null    int64
+ 32  Soil_Type18                         700 non-null    int64
+ 33  Soil_Type19                         700 non-null    int64
+ 34  Soil_Type20                         700 non-null    int64
+ 35  Soil_Type21                         700 non-null    int64
+ 36  Soil_Type22                         700 non-null    int64
+ 37  Soil_Type23                         700 non-null    int64
+ 38  Soil_Type24                         700 non-null    int64
+ 39  Soil_Type25                         700 non-null    int64
+ 40  Soil_Type26                         700 non-null    int64
+ 41  Soil_Type27                         700 non-null    int64
+ 42  Soil_Type28                         700 non-null    int64
+ 43  Soil_Type29                         700 non-null    int64
+ 44  Soil_Type30                         700 non-null    int64
+ 45  Soil_Type31                         700 non-null    int64
+ 46  Soil_Type32                         700 non-null    int64
+ 47  Soil_Type33                         700 non-null    int64
+ 48  Soil_Type34                         700 non-null    int64
+ 49  Soil_Type35                         700 non-null    int64
+ 50  Soil_Type36                         700 non-null    int64
+ 51  Soil_Type37                         700 non-null    int64
+ 52  Soil_Type38                         700 non-null    int64
+ 53  Soil_Type39                         700 non-null    int64
+ 54  Soil_Type40                         700 non-null    int64
+ 55  Cover_Type                          700 non-null    int64
+dtypes: int64(56)
+memory usage: 311.7 KB
+[2025-09-25T20:58:54.001+0000] {logging_mixin.py:188} INFO - None
+[2025-09-25T20:58:54.002+0000] {logging_mixin.py:188} INFO - 
+Missing Values:
+[2025-09-25T20:58:54.004+0000] {logging_mixin.py:188} INFO - Id                                    0
+Elevation                             0
+Aspect                                0
+Slope                                 0
+Horizontal_Distance_To_Hydrology      0
+Vertical_Distance_To_Hydrology        0
+Horizontal_Distance_To_Roadways       0
+Hillshade_9am                         0
+Hillshade_Noon                        0
+Hillshade_3pm                         0
+Horizontal_Distance_To_Fire_Points    0
+Wilderness_Area1                      0
+Wilderness_Area2                      0
+Wilderness_Area3                      0
+Wilderness_Area4                      0
+Soil_Type1                            0
+Soil_Type2                            0
+Soil_Type3                            0
+Soil_Type4                            0
+Soil_Type5                            0
+Soil_Type6                            0
+Soil_Type7                            0
+Soil_Type8                            0
+Soil_Type9                            0
+Soil_Type10                           0
+Soil_Type11                           0
+Soil_Type12                           0
+Soil_Type13                           0
+Soil_Type14                           0
+Soil_Type15                           0
+Soil_Type16                           0
+Soil_Type17                           0
+Soil_Type18                           0
+Soil_Type19                           0
+Soil_Type20                           0
+Soil_Type21                           0
+Soil_Type22                           0
+Soil_Type23                           0
+Soil_Type24                           0
+Soil_Type25                           0
+Soil_Type26                           0
+Soil_Type27                           0
+Soil_Type28                           0
+Soil_Type29                           0
+Soil_Type30                           0
+Soil_Type31                           0
+Soil_Type32                           0
+Soil_Type33                           0
+Soil_Type34                           0
+Soil_Type35                           0
+Soil_Type36                           0
+Soil_Type37                           0
+Soil_Type38                           0
+Soil_Type39                           0
+Soil_Type40                           0
+Cover_Type                            0
+dtype: int64
+[2025-09-25T20:58:54.004+0000] {logging_mixin.py:188} INFO - 
+Summary Statistics:
+[2025-09-25T20:58:54.266+0000] {logging_mixin.py:188} INFO -                Id    Elevation  ...  Soil_Type40  Cover_Type
+count  700.000000   700.000000  ...   700.000000  700.000000
+mean   500.472857  2864.990000  ...     0.001429    2.340000
+std    285.528239   173.629194  ...     0.037796    1.345304
+min      2.000000  2489.000000  ...     0.000000    1.000000
+25%    253.500000  2733.750000  ...     0.000000    2.000000
+50%    504.500000  2897.000000  ...     0.000000    2.000000
+75%    741.500000  2984.250000  ...     0.000000    2.000000
+max    999.000000  3267.000000  ...     1.000000    5.000000
+
+[8 rows x 56 columns]
+[2025-09-25T20:58:54.432+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:43: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:58:54.748+0000] {category.py:223} INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2025-09-25T20:58:54.750+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:44: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.countplot(x=target_col, data=df, palette='viridis')
+
+[2025-09-25T20:58:54.766+0000] {category.py:223} INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2025-09-25T20:58:55.258+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:58:55.971+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:58:56.619+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:58:57.225+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:58:57.846+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:58:58.456+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:58:59.018+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:58:59.783+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:00.333+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:01.619+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:02.336+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:03.031+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:03.622+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:04.254+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:04.817+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:05.407+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:06.039+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:06.585+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:07.023+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:07.449+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:07.886+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:08.321+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:08.774+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:09.259+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:09.768+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:10.246+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:10.722+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:11.186+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:11.661+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:12.154+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:12.635+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:13.082+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:13.539+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:14.099+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:15.058+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:15.554+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:15.960+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:16.408+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:16.895+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:17.317+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:17.770+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:18.177+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:18.655+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:19.133+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:19.592+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:20.003+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:20.459+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:20.893+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:21.274+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:21.729+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:22.183+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:22.611+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:23.011+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:23.400+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:23.874+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:56: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(8,6))
+
+[2025-09-25T20:59:24.315+0000] {warnings.py:109} WARNING - /home/covertype/Covertype/airflow/dags/Eda.py:65: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  plt.figure(figsize=(15,12))
+
+[2025-09-25T20:59:26.333+0000] {logging_mixin.py:188} INFO - EDA complete. Plots saved to /home/covertype/Covertype/airflow/dags/eda_plots
+[2025-09-25T20:59:26.334+0000] {python.py:237} INFO - Done. Returned value was: EDA done
+[2025-09-25T20:59:26.335+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-25T20:59:26.367+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_eda.perform_eda, run_id=manual__2025-09-25T20:49:12.084877+00:00, execution_date=20250925T204912, start_date=20250925T205853, end_date=20250925T205926
+[2025-09-25T20:59:26.463+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-25T20:59:26.491+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T20:59:26.511+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,11 @@
+[2025-09-07T09:28:32.794+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-07T09:28:32.841+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-07T09:21:43.985884+00:00 [queued]>
+[2025-09-07T09:28:32.853+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-07T09:21:43.985884+00:00 [queued]>
+[2025-09-07T09:28:32.854+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-07T09:28:32.906+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_preprocessing.preprocess> on 2025-09-07 09:21:43.985884+00:00
+[2025-09-07T09:28:32.923+0000] {standard_task_runner.py:64} INFO - Started process 140858 to run task
+[2025-09-07T09:28:32.933+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_preprocessing.preprocess', 'manual__2025-09-07T09:21:43.985884+00:00', '--job-id', '38', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpm9xc012u']
+[2025-09-07T09:28:32.935+0000] {standard_task_runner.py:91} INFO - Job 38: Subtask data_preprocessing.preprocess
+[2025-09-07T09:28:33.043+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_preprocessing.preprocess manual__2025-09-07T09:21:43.985884+00:00 [running]> on host Mlops
+[2025-09-07T09:28:33.240+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_preprocessing.preprocess' AIRFLOW_CTX_EXECUTION_DATE='2025-09-07T09:21:43.985884+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-07T09:21:43.985884+00:00'
+[2025-09-07T09:28:33.242+0000] {taskinstance.py:430} INFO - ::endgroup::

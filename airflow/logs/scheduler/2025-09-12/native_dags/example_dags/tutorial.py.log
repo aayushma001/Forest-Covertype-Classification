@@ -1,0 +1,7 @@
+[2025-09-12T07:59:52.475+0000] {processor.py:161} INFO - Started process (PID=6557) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/tutorial.py
+[2025-09-12T07:59:52.476+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-09-12T07:59:52.478+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:52.478+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/tutorial.py
+[2025-09-12T07:59:52.489+0000] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/tutorial.py
+[2025-09-12T07:59:52.512+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:52.512+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-12T07:59:52.537+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:52.537+0000] {dag.py:3947} INFO - Setting next_dagrun for tutorial to 2025-09-11 00:00:00+00:00, run_after=2025-09-12 00:00:00+00:00
+[2025-09-12T07:59:52.580+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/tutorial.py took 0.112 seconds

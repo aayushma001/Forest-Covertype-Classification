@@ -1,0 +1,5 @@
+[2025-09-12T07:59:40.973+0000] {processor.py:161} INFO - Started process (PID=6541) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-09-12T07:59:40.974+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-09-12T07:59:40.975+0000] {logging_mixin.py:188} INFO - [2025-09-12T07:59:40.975+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-09-12T07:59:40.979+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-09-12T07:59:40.999+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/subdags/subdag.py took 0.034 seconds

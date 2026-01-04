@@ -1,0 +1,117 @@
+[2025-09-27T06:58:51.812+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-27T06:58:51.845+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-27T06:49:42.690020+00:00 [queued]>
+[2025-09-27T06:58:51.859+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-27T06:49:42.690020+00:00 [queued]>
+[2025-09-27T06:58:51.859+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-27T06:58:51.898+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): model_training.train_and_select_best_model> on 2025-09-27 06:49:42.690020+00:00
+[2025-09-27T06:58:51.924+0000] {standard_task_runner.py:64} INFO - Started process 503682 to run task
+[2025-09-27T06:58:51.932+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'model_training.train_and_select_best_model', 'manual__2025-09-27T06:49:42.690020+00:00', '--job-id', '586', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmph0ovme6q']
+[2025-09-27T06:58:51.933+0000] {standard_task_runner.py:91} INFO - Job 586: Subtask model_training.train_and_select_best_model
+[2025-09-27T06:58:51.990+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-27T06:49:42.690020+00:00 [running]> on host Mlops
+[2025-09-27T06:58:52.092+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='model_training.train_and_select_best_model' AIRFLOW_CTX_EXECUTION_DATE='2025-09-27T06:49:42.690020+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-27T06:49:42.690020+00:00'
+[2025-09-27T06:58:52.096+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-27T06:58:52.097+0000] {ModelTraining.py:156} INFO - Starting train_and_select_best_model
+[2025-09-27T06:58:52.196+0000] {connectionpool.py:870} WARNING - Retrying (Retry(total=4, connect=4, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae9a2550>: Failed to establish a new connection: [Errno 111] Connection refused')': /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment
+[2025-09-27T06:58:56.673+0000] {connectionpool.py:870} WARNING - Retrying (Retry(total=3, connect=3, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae9a2af0>: Failed to establish a new connection: [Errno 111] Connection refused')': /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment
+[2025-09-27T06:59:04.858+0000] {connectionpool.py:870} WARNING - Retrying (Retry(total=2, connect=2, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae9b0280>: Failed to establish a new connection: [Errno 111] Connection refused')': /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment
+[2025-09-27T06:59:21.123+0000] {connectionpool.py:870} WARNING - Retrying (Retry(total=1, connect=1, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae94a550>: Failed to establish a new connection: [Errno 111] Connection refused')': /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment
+[2025-09-27T06:59:53.891+0000] {connectionpool.py:870} WARNING - Retrying (Retry(total=0, connect=0, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae94a4f0>: Failed to establish a new connection: [Errno 111] Connection refused')': /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment
+[2025-09-27T06:59:53.894+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-27T06:59:53.895+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connection.py", line 199, in _new_conn
+    sock = connection.create_connection(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connectionpool.py", line 789, in urlopen
+    response = self._make_request(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connectionpool.py", line 495, in _make_request
+    conn.request(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connection.py", line 441, in request
+    self.endheaders()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/http/client.py", line 1251, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/http/client.py", line 1011, in _send_output
+    self.send(msg)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/http/client.py", line 951, in send
+    self.connect()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connection.py", line 279, in connect
+    self.sock = self._new_conn()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connection.py", line 214, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x7bfcae94ad90>: Failed to establish a new connection: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connectionpool.py", line 873, in urlopen
+    return self.urlopen(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connectionpool.py", line 873, in urlopen
+    return self.urlopen(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connectionpool.py", line 873, in urlopen
+    return self.urlopen(
+  [Previous line repeated 2 more times]
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/connectionpool.py", line 843, in urlopen
+    retries = retries.increment(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae94ad90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/utils/rest_utils.py", line 187, in http_request
+    return _get_http_response_with_retries(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/utils/request_utils.py", line 237, in _get_http_response_with_retries
+    return session.request(method, url, allow_redirects=allow_redirects, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae94ad90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 158, in train_and_select_best_model
+    mlflow.set_experiment(EXPERIMENT_NAME)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/tracking/fluent.py", line 143, in set_experiment
+    experiment = client.get_experiment_by_name(experiment_name)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/tracking/client.py", line 1240, in get_experiment_by_name
+    return self._tracking_client.get_experiment_by_name(name)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/tracking/_tracking_service/client.py", line 484, in get_experiment_by_name
+    return self.store.get_experiment_by_name(name)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/store/tracking/rest_store.py", line 518, in get_experiment_by_name
+    response_proto = self._call_endpoint(GetExperimentByName, req_body)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/store/tracking/rest_store.py", line 81, in _call_endpoint
+    return call_endpoint(self.get_host_creds(), endpoint, method, json_body, response_proto)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/utils/rest_utils.py", line 357, in call_endpoint
+    response = http_request(**call_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/mlflow/utils/rest_utils.py", line 210, in http_request
+    raise MlflowException(f"API request to {url} failed with exception {e}")
+mlflow.exceptions.MlflowException: API request to http://localhost:5000/api/2.0/mlflow/experiments/get-by-name failed with exception HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae94ad90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+[2025-09-27T06:59:53.916+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=Covertype_Ingestion, task_id=model_training.train_and_select_best_model, run_id=manual__2025-09-27T06:49:42.690020+00:00, execution_date=20250927T064942, start_date=20250927T065851, end_date=20250927T065953
+[2025-09-27T06:59:53.950+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 586 for task model_training.train_and_select_best_model (API request to http://localhost:5000/api/2.0/mlflow/experiments/get-by-name failed with exception HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/2.0/mlflow/experiments/get-by-name?experiment_name=Covertype_Classification_Experiment (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7bfcae94ad90>: Failed to establish a new connection: [Errno 111] Connection refused')); 503682)
+[2025-09-27T06:59:53.975+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-09-27T06:59:53.997+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-27T06:59:54.022+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

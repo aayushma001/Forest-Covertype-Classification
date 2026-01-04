@@ -1,0 +1,8 @@
+[2025-09-12T08:00:13.237+0000] {processor.py:161} INFO - Started process (PID=6580) to work on /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-12T08:00:13.239+0000] {processor.py:830} INFO - Processing file /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-12T08:00:13.240+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:13.240+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-12T08:00:13.248+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:13.247+0000] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-12T08:00:13.248+0000] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-12T08:00:13.290+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:13.290+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-09-12T08:00:13.325+0000] {logging_mixin.py:188} INFO - [2025-09-12T08:00:13.325+0000] {dag.py:3947} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-12T08:00:13.366+0000] {processor.py:183} INFO - Processing /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/example_dags/example_python_operator.py took 0.139 seconds

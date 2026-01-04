@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/597965360821007766/5605458560124ce2ab9ed8a8d92ac1f7/artifacts
+end_time: 1759136396528
+entry_point_name: ''
+experiment_id: '597965360821007766'
+lifecycle_stage: active
+run_id: 5605458560124ce2ab9ed8a8d92ac1f7
+run_name: API_Prediction
+run_uuid: 5605458560124ce2ab9ed8a8d92ac1f7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759136396486
+status: 3
+tags: []
+user_id: covertype

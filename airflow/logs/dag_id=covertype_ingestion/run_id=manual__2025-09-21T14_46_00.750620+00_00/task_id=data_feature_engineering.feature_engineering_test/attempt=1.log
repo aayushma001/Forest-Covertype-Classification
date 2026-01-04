@@ -1,0 +1,20 @@
+[2025-09-21T14:55:31.984+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-21T14:55:31.997+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_engineering.feature_engineering_test manual__2025-09-21T14:46:00.750620+00:00 [queued]>
+[2025-09-21T14:55:32.004+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_engineering.feature_engineering_test manual__2025-09-21T14:46:00.750620+00:00 [queued]>
+[2025-09-21T14:55:32.004+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-21T14:55:32.028+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_feature_engineering.feature_engineering_test> on 2025-09-21 14:46:00.750620+00:00
+[2025-09-21T14:55:32.038+0000] {standard_task_runner.py:64} INFO - Started process 207826 to run task
+[2025-09-21T14:55:32.046+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_feature_engineering.feature_engineering_test', 'manual__2025-09-21T14:46:00.750620+00:00', '--job-id', '291', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpyi572qw_']
+[2025-09-21T14:55:32.047+0000] {standard_task_runner.py:91} INFO - Job 291: Subtask data_feature_engineering.feature_engineering_test
+[2025-09-21T14:55:32.110+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_feature_engineering.feature_engineering_test manual__2025-09-21T14:46:00.750620+00:00 [running]> on host Mlops
+[2025-09-21T14:55:32.350+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_feature_engineering.feature_engineering_test' AIRFLOW_CTX_EXECUTION_DATE='2025-09-21T14:46:00.750620+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-21T14:46:00.750620+00:00'
+[2025-09-21T14:55:32.352+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-21T14:55:32.367+0000] {logging_mixin.py:188} INFO - Loaded test split from Redis. Shape: (200, 56)
+[2025-09-21T14:55:32.378+0000] {logging_mixin.py:188} INFO - Feature engineering complete for test. Shape: (200, 60)
+[2025-09-21T14:55:32.396+0000] {logging_mixin.py:188} INFO - ✅ Stored engineered features in Redis: DataEngineered_test
+[2025-09-21T14:55:32.397+0000] {python.py:237} INFO - Done. Returned value was: done
+[2025-09-21T14:55:32.397+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-21T14:55:32.450+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Covertype_Ingestion, task_id=data_feature_engineering.feature_engineering_test, run_id=manual__2025-09-21T14:46:00.750620+00:00, execution_date=20250921T144600, start_date=20250921T145531, end_date=20250921T145532
+[2025-09-21T14:55:32.531+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-09-21T14:55:32.563+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-21T14:55:32.588+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

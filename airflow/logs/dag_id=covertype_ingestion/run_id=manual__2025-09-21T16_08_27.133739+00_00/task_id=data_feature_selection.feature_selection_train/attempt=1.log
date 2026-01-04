@@ -1,0 +1,52 @@
+[2025-09-21T16:19:06.606+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-21T16:19:06.666+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-21T16:08:27.133739+00:00 [queued]>
+[2025-09-21T16:19:06.693+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-21T16:08:27.133739+00:00 [queued]>
+[2025-09-21T16:19:06.695+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-21T16:19:06.799+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_feature_selection.feature_selection_train> on 2025-09-21 16:08:27.133739+00:00
+[2025-09-21T16:19:06.848+0000] {standard_task_runner.py:64} INFO - Started process 237052 to run task
+[2025-09-21T16:19:06.861+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_feature_selection.feature_selection_train', 'manual__2025-09-21T16:08:27.133739+00:00', '--job-id', '329', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpo2t77ak4']
+[2025-09-21T16:19:06.863+0000] {standard_task_runner.py:91} INFO - Job 329: Subtask data_feature_selection.feature_selection_train
+[2025-09-21T16:19:07.021+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-21T16:08:27.133739+00:00 [running]> on host Mlops
+[2025-09-21T16:19:07.790+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_feature_selection.feature_selection_train' AIRFLOW_CTX_EXECUTION_DATE='2025-09-21T16:08:27.133739+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-21T16:08:27.133739+00:00'
+[2025-09-21T16:19:07.793+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-21T16:19:07.849+0000] {logging_mixin.py:188} INFO - Loaded engineered data for split 'train' — Shape: (700, 60)
+[2025-09-21T16:19:07.851+0000] {logging_mixin.py:188} INFO - 🚧 Starting feature selection for 'train'...
+[2025-09-21T16:19:07.870+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-21T16:19:07.871+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/home/covertype/Covertype/airflow/dags/FeatureSelection.py", line 65, in store_selected_features
+    df_selected = feature_selection(split)
+  File "/home/covertype/Covertype/airflow/dags/FeatureSelection.py", line 46, in feature_selection
+    X_var = pd.DataFrame(selector.fit_transform(X), columns=X.columns[selector.get_support()])
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/sklearn/utils/_set_output.py", line 157, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/sklearn/base.py", line 916, in fit_transform
+    return self.fit(X, **fit_params).transform(X)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/sklearn/base.py", line 1152, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/sklearn/feature_selection/_variance_threshold.py", line 99, in fit
+    X = self._validate_data(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/sklearn/base.py", line 605, in _validate_data
+    out = check_array(X, input_name="X", **check_params)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/sklearn/utils/validation.py", line 915, in check_array
+    array = _asarray_with_order(array, order=order, dtype=dtype, xp=xp)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/sklearn/utils/_array_api.py", line 380, in _asarray_with_order
+    array = numpy.asarray(array, order=order, dtype=dtype)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/pandas/core/generic.py", line 1998, in __array__
+    arr = np.asarray(values, dtype=dtype)
+ValueError: could not convert string to float: 'Wilderness_Area1'
+[2025-09-21T16:19:07.921+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=Covertype_Ingestion, task_id=data_feature_selection.feature_selection_train, run_id=manual__2025-09-21T16:08:27.133739+00:00, execution_date=20250921T160827, start_date=20250921T161906, end_date=20250921T161907
+[2025-09-21T16:19:07.984+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 329 for task data_feature_selection.feature_selection_train (could not convert string to float: 'Wilderness_Area1'; 237052)
+[2025-09-21T16:19:08.064+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-09-21T16:19:08.130+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-21T16:19:08.173+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

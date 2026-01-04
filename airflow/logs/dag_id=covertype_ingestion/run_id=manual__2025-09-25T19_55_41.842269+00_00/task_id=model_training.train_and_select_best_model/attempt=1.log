@@ -1,0 +1,249 @@
+[2025-09-25T20:03:47.621+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-25T20:03:47.654+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T19:55:41.842269+00:00 [queued]>
+[2025-09-25T20:03:47.663+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T19:55:41.842269+00:00 [queued]>
+[2025-09-25T20:03:47.663+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-25T20:03:47.704+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): model_training.train_and_select_best_model> on 2025-09-25 19:55:41.842269+00:00
+[2025-09-25T20:03:47.728+0000] {standard_task_runner.py:64} INFO - Started process 162290 to run task
+[2025-09-25T20:03:47.738+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'model_training.train_and_select_best_model', 'manual__2025-09-25T19:55:41.842269+00:00', '--job-id', '531', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpv_cu5zxj']
+[2025-09-25T20:03:47.740+0000] {standard_task_runner.py:91} INFO - Job 531: Subtask model_training.train_and_select_best_model
+[2025-09-25T20:03:47.807+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.model_training.train_and_select_best_model manual__2025-09-25T19:55:41.842269+00:00 [running]> on host Mlops
+[2025-09-25T20:03:47.921+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='model_training.train_and_select_best_model' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T19:55:41.842269+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T19:55:41.842269+00:00'
+[2025-09-25T20:03:47.923+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-25T20:03:47.924+0000] {ModelTraining.py:155} INFO - Starting train_and_select_best_model
+[2025-09-25T20:03:47.958+0000] {ModelTraining.py:68} INFO - Loaded 'train' split from Redis. Shape: (700, 21)
+[2025-09-25T20:03:47.968+0000] {ModelTraining.py:68} INFO - Loaded 'val' split from Redis. Shape: (100, 19)
+[2025-09-25T20:03:47.982+0000] {ModelTraining.py:186} INFO - Heuristic baseline validation accuracy: 0.5800
+[2025-09-25T20:03:48.272+0000] {ModelTraining.py:205} INFO - Training classical model: LogisticRegression
+[2025-09-25T20:03:48.314+0000] {ModelTraining.py:209} INFO - LogisticRegression validation accuracy: 0.7300
+[2025-09-25T20:03:48.318+0000] {ModelTraining.py:210} INFO - 
+              precision    recall  f1-score   support
+
+           1       0.67      0.61      0.64        23
+           2       0.74      0.86      0.79        58
+           5       0.82      0.47      0.60        19
+
+    accuracy                           0.73       100
+   macro avg       0.74      0.65      0.68       100
+weighted avg       0.74      0.73      0.72       100
+
+[2025-09-25T20:03:52.206+0000] {warnings.py:109} WARNING - /home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/_distutils_hack/__init__.py:31: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+[2025-09-25T20:03:52.232+0000] {logging_mixin.py:188} WARNING - 2025/09/25 20:03:52 WARNING mlflow.models.model: Input example should be provided to infer model signature if the model signature is not provided when logging the model.
+[2025-09-25T20:03:52.243+0000] {ModelTraining.py:205} INFO - Training classical model: DecisionTree
+[2025-09-25T20:03:52.263+0000] {ModelTraining.py:209} INFO - DecisionTree validation accuracy: 0.7400
+[2025-09-25T20:03:52.266+0000] {ModelTraining.py:210} INFO - 
+              precision    recall  f1-score   support
+
+           1       0.58      0.61      0.60        23
+           2       0.77      0.81      0.79        58
+           5       0.87      0.68      0.76        19
+
+    accuracy                           0.74       100
+   macro avg       0.74      0.70      0.72       100
+weighted avg       0.75      0.74      0.74       100
+
+[2025-09-25T20:03:54.381+0000] {logging_mixin.py:188} WARNING - 2025/09/25 20:03:54 WARNING mlflow.models.model: Input example should be provided to infer model signature if the model signature is not provided when logging the model.
+[2025-09-25T20:03:54.384+0000] {ModelTraining.py:232} INFO - Best classical model: DecisionTree (acc=0.7400)
+[2025-09-25T20:03:54.385+0000] {ModelTraining.py:121} INFO - NN training: nodes=32, dropout=0.0, lr=0.005, epochs=20
+[2025-09-25T20:03:55.646+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-25T20:03:55.647+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 235, in train_and_select_best_model
+    nn_model, nn_history, nn_config = train_nn_and_tune(
+  File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 123, in train_nn_and_tune
+    history = model.fit(
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/utils/traceback_utils.py", line 70, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/tensorflow/python/eager/execute.py", line 52, in quick_execute
+    tensors = pywrap_tfe.TFE_Py_Execute(ctx._handle, device_name, op_name,
+tensorflow.python.framework.errors_impl.InvalidArgumentError: Graph execution error:
+
+Detected at node 'sparse_categorical_crossentropy/SparseSoftmaxCrossEntropyWithLogits/SparseSoftmaxCrossEntropyWithLogits' defined at (most recent call last):
+    File "/home/covertype/miniconda/envs/data_ingestion/bin/airflow", line 8, in <module>
+      sys.exit(main())
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/__main__.py", line 58, in main
+      args.func(args)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+      return func(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/utils/cli.py", line 114, in wrapper
+      return f(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 441, in task_run
+      task_return_code = _run_task_by_selected_method(args, _dag, ti)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 219, in _run_task_by_selected_method
+      return _run_task_by_local_task_job(args, ti)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 281, in _run_task_by_local_task_job
+      ret = run_job(job=job_runner.job, execute_callable=job_runner._execute)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/utils/session.py", line 79, in wrapper
+      return func(*args, session=session, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/jobs/job.py", line 402, in run_job
+      return execute_job(job, execute_callable=execute_callable)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/jobs/job.py", line 431, in execute_job
+      ret = execute_callable()
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/jobs/local_task_job_runner.py", line 168, in _execute
+      self.task_runner.start()
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 52, in start
+      self.process = self._start_by_fork()
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 103, in _start_by_fork
+      ret = args.func(args, dag=self.dag)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+      return func(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/utils/cli.py", line 114, in wrapper
+      return f(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 441, in task_run
+      task_return_code = _run_task_by_selected_method(args, _dag, ti)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 221, in _run_task_by_selected_method
+      return _run_raw_task(args, ti)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 300, in _run_raw_task
+      return ti._run_raw_task(
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/utils/session.py", line 79, in wrapper
+      return func(*args, session=session, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2479, in _run_raw_task
+      self._execute_task_with_callbacks(context, test_mode, session=session)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2676, in _execute_task_with_callbacks
+      result = self._execute_task(context, task_orig)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2701, in _execute_task
+      return _execute_task(self, context, task_orig)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+      result = _execute_callable(context=context, **execute_callable_kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+      return execute_callable(context=context, **execute_callable_kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+      return func(self, *args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+      return_value = self.execute_callable()
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+      return self.python_callable(*self.op_args, **self.op_kwargs)
+    File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 235, in train_and_select_best_model
+      nn_model, nn_history, nn_config = train_nn_and_tune(
+    File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 123, in train_nn_and_tune
+      history = model.fit(
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/utils/traceback_utils.py", line 65, in error_handler
+      return fn(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1650, in fit
+      tmp_logs = self.train_function(iterator)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1249, in train_function
+      return step_function(self, iterator)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1233, in step_function
+      outputs = model.distribute_strategy.run(run_step, args=(data,))
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1222, in run_step
+      outputs = model.train_step(data)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1024, in train_step
+      loss = self.compute_loss(x, y, y_pred, sample_weight)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1082, in compute_loss
+      return self.compiled_loss(
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/compile_utils.py", line 265, in __call__
+      loss_value = loss_obj(y_t, y_p, sample_weight=sw)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/losses.py", line 152, in __call__
+      losses = call_fn(y_true, y_pred)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/losses.py", line 284, in call
+      return ag_fn(y_true, y_pred, **self._fn_kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/losses.py", line 2098, in sparse_categorical_crossentropy
+      return backend.sparse_categorical_crossentropy(
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/backend.py", line 5633, in sparse_categorical_crossentropy
+      res = tf.nn.sparse_softmax_cross_entropy_with_logits(
+Node: 'sparse_categorical_crossentropy/SparseSoftmaxCrossEntropyWithLogits/SparseSoftmaxCrossEntropyWithLogits'
+Received a label value of 5 which is outside the valid range of [0, 3).  Label values: 1 2 2 1 2 2 2 2 2 2 2 1 2 2 2 5 2 2 1 5 2 2 2 5 5 1 2 2 2 2 1 2 2 2 5 5 1 2 2 5 2 1 2 2 2 5 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 2 1 5 5 5 2 2 2 2 5 1 2 5 2 5 2 2 5 1 1 2 2 5 2 1 1 5 1 2 5 2 5 2 2 2 2 2 5 2 2 2 1 2 5 2 5 2 1 1 2 2 2 1 2 2 2 2 2 2 2 5 1 2 5 2
+	 [[{{node sparse_categorical_crossentropy/SparseSoftmaxCrossEntropyWithLogits/SparseSoftmaxCrossEntropyWithLogits}}]] [Op:__inference_train_function_994]
+[2025-09-25T20:03:55.655+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=Covertype_Ingestion, task_id=model_training.train_and_select_best_model, run_id=manual__2025-09-25T19:55:41.842269+00:00, execution_date=20250925T195541, start_date=20250925T200347, end_date=20250925T200355
+[2025-09-25T20:03:55.694+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 531 for task model_training.train_and_select_best_model (Graph execution error:
+
+Detected at node 'sparse_categorical_crossentropy/SparseSoftmaxCrossEntropyWithLogits/SparseSoftmaxCrossEntropyWithLogits' defined at (most recent call last):
+    File "/home/covertype/miniconda/envs/data_ingestion/bin/airflow", line 8, in <module>
+      sys.exit(main())
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/__main__.py", line 58, in main
+      args.func(args)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+      return func(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/utils/cli.py", line 114, in wrapper
+      return f(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 441, in task_run
+      task_return_code = _run_task_by_selected_method(args, _dag, ti)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 219, in _run_task_by_selected_method
+      return _run_task_by_local_task_job(args, ti)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 281, in _run_task_by_local_task_job
+      ret = run_job(job=job_runner.job, execute_callable=job_runner._execute)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/utils/session.py", line 79, in wrapper
+      return func(*args, session=session, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/jobs/job.py", line 402, in run_job
+      return execute_job(job, execute_callable=execute_callable)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/jobs/job.py", line 431, in execute_job
+      ret = execute_callable()
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/jobs/local_task_job_runner.py", line 168, in _execute
+      self.task_runner.start()
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 52, in start
+      self.process = self._start_by_fork()
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 103, in _start_by_fork
+      ret = args.func(args, dag=self.dag)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+      return func(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/utils/cli.py", line 114, in wrapper
+      return f(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 441, in task_run
+      task_return_code = _run_task_by_selected_method(args, _dag, ti)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 221, in _run_task_by_selected_method
+      return _run_raw_task(args, ti)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 300, in _run_raw_task
+      return ti._run_raw_task(
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/utils/session.py", line 79, in wrapper
+      return func(*args, session=session, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2479, in _run_raw_task
+      self._execute_task_with_callbacks(context, test_mode, session=session)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2676, in _execute_task_with_callbacks
+      result = self._execute_task(context, task_orig)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2701, in _execute_task
+      return _execute_task(self, context, task_orig)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+      result = _execute_callable(context=context, **execute_callable_kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+      return execute_callable(context=context, **execute_callable_kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+      return func(self, *args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+      return_value = self.execute_callable()
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+      return self.python_callable(*self.op_args, **self.op_kwargs)
+    File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 235, in train_and_select_best_model
+      nn_model, nn_history, nn_config = train_nn_and_tune(
+    File "/home/covertype/Covertype/airflow/dags/ModelTraining.py", line 123, in train_nn_and_tune
+      history = model.fit(
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/utils/traceback_utils.py", line 65, in error_handler
+      return fn(*args, **kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1650, in fit
+      tmp_logs = self.train_function(iterator)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1249, in train_function
+      return step_function(self, iterator)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1233, in step_function
+      outputs = model.distribute_strategy.run(run_step, args=(data,))
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1222, in run_step
+      outputs = model.train_step(data)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1024, in train_step
+      loss = self.compute_loss(x, y, y_pred, sample_weight)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/training.py", line 1082, in compute_loss
+      return self.compiled_loss(
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/engine/compile_utils.py", line 265, in __call__
+      loss_value = loss_obj(y_t, y_p, sample_weight=sw)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/losses.py", line 152, in __call__
+      losses = call_fn(y_true, y_pred)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/losses.py", line 284, in call
+      return ag_fn(y_true, y_pred, **self._fn_kwargs)
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/losses.py", line 2098, in sparse_categorical_crossentropy
+      return backend.sparse_categorical_crossentropy(
+    File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/keras/backend.py", line 5633, in sparse_categorical_crossentropy
+      res = tf.nn.sparse_softmax_cross_entropy_with_logits(
+Node: 'sparse_categorical_crossentropy/SparseSoftmaxCrossEntropyWithLogits/SparseSoftmaxCrossEntropyWithLogits'
+Received a label value of 5 which is outside the valid range of [0, 3).  Label values: 1 2 2 1 2 2 2 2 2 2 2 1 2 2 2 5 2 2 1 5 2 2 2 5 5 1 2 2 2 2 1 2 2 2 5 5 1 2 2 5 2 1 2 2 2 5 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 2 1 5 5 5 2 2 2 2 5 1 2 5 2 5 2 2 5 1 1 2 2 5 2 1 1 5 1 2 5 2 5 2 2 2 2 2 5 2 2 2 1 2 5 2 5 2 1 1 2 2 2 1 2 2 2 2 2 2 2 5 1 2 5 2
+	 [[{{node sparse_categorical_crossentropy/SparseSoftmaxCrossEntropyWithLogits/SparseSoftmaxCrossEntropyWithLogits}}]] [Op:__inference_train_function_994]; 162290)
+[2025-09-25T20:03:55.784+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-09-25T20:03:55.797+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T20:03:55.819+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

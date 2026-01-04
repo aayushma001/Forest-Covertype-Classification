@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/597965360821007766
+creation_time: 1759001430731
+experiment_id: '597965360821007766'
+last_update_time: 1759001430731
+lifecycle_stage: active
+name: Covertype_Classification_Experiment

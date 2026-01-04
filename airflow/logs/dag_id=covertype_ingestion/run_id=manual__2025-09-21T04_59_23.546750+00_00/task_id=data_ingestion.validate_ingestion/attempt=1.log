@@ -1,0 +1,18 @@
+[2025-09-21T05:01:29.172+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-21T05:01:29.183+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_ingestion.validate_ingestion manual__2025-09-21T04:59:23.546750+00:00 [queued]>
+[2025-09-21T05:01:29.188+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_ingestion.validate_ingestion manual__2025-09-21T04:59:23.546750+00:00 [queued]>
+[2025-09-21T05:01:29.188+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-21T05:01:29.221+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_ingestion.validate_ingestion> on 2025-09-21 04:59:23.546750+00:00
+[2025-09-21T05:01:29.234+0000] {standard_task_runner.py:64} INFO - Started process 92661 to run task
+[2025-09-21T05:01:29.240+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_ingestion.validate_ingestion', 'manual__2025-09-21T04:59:23.546750+00:00', '--job-id', '236', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpd8lu60b9']
+[2025-09-21T05:01:29.240+0000] {standard_task_runner.py:91} INFO - Job 236: Subtask data_ingestion.validate_ingestion
+[2025-09-21T05:01:29.287+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_ingestion.validate_ingestion manual__2025-09-21T04:59:23.546750+00:00 [running]> on host Mlops
+[2025-09-21T05:01:29.384+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_ingestion.validate_ingestion' AIRFLOW_CTX_EXECUTION_DATE='2025-09-21T04:59:23.546750+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-21T04:59:23.546750+00:00'
+[2025-09-21T05:01:29.385+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-21T05:02:45.200+0000] {local_task_job_runner.py:313} WARNING - State of this instance has been externally set to failed. Terminating instance.
+[2025-09-21T05:02:45.202+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-09-21T05:02:45.220+0000] {process_utils.py:132} INFO - Sending Signals.SIGTERM to group 92661. PIDs of all processes in the group: [92661]
+[2025-09-21T05:02:45.220+0000] {process_utils.py:87} INFO - Sending the signal Signals.SIGTERM to group 92661
+[2025-09-21T05:02:45.223+0000] {taskinstance.py:2611} ERROR - Received SIGTERM. Terminating subprocesses.
+[2025-09-21T05:02:45.228+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-21T05:02:45.284+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=92661, status='terminated', exitcode=0, started='05:01:29') (92661) terminated with exit code 0

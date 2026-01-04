@@ -1,0 +1,38 @@
+[2025-09-25T19:54:29.671+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-25T19:54:29.703+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-25T19:46:41.756029+00:00 [queued]>
+[2025-09-25T19:54:29.714+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-25T19:46:41.756029+00:00 [queued]>
+[2025-09-25T19:54:29.714+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-09-25T19:54:29.742+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): data_feature_selection.feature_selection_train> on 2025-09-25 19:46:41.756029+00:00
+[2025-09-25T19:54:29.760+0000] {standard_task_runner.py:64} INFO - Started process 159488 to run task
+[2025-09-25T19:54:29.766+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Covertype_Ingestion', 'data_feature_selection.feature_selection_train', 'manual__2025-09-25T19:46:41.756029+00:00', '--job-id', '515', '--raw', '--subdir', 'DAGS_FOLDER/DataIngestion.py', '--cfg-path', '/tmp/tmpjcy4vw3z']
+[2025-09-25T19:54:29.767+0000] {standard_task_runner.py:91} INFO - Job 515: Subtask data_feature_selection.feature_selection_train
+[2025-09-25T19:54:29.840+0000] {task_command.py:426} INFO - Running <TaskInstance: Covertype_Ingestion.data_feature_selection.feature_selection_train manual__2025-09-25T19:46:41.756029+00:00 [running]> on host Mlops
+[2025-09-25T19:54:29.963+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Covertype_Ingestion' AIRFLOW_CTX_TASK_ID='data_feature_selection.feature_selection_train' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T19:46:41.756029+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T19:46:41.756029+00:00'
+[2025-09-25T19:54:29.965+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-25T19:54:29.989+0000] {logging_mixin.py:188} INFO - Loaded engineered data for split 'train' — Shape: (700, 60)
+[2025-09-25T19:54:29.990+0000] {logging_mixin.py:188} INFO - Starting feature selection for 'train'...
+[2025-09-25T19:54:30.004+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-25T19:54:30.005+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+  File "/home/covertype/miniconda/envs/data_ingestion/lib/python3.8/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/home/covertype/Covertype/airflow/dags/FeatureSelection.py", line 66, in store_selected_features
+    df_selected = feature_selection(split)
+  File "/home/covertype/Covertype/airflow/dags/FeatureSelection.py", line 52, in feature_selection
+    to_drop = [column for column in upper.columns if any(upper[column] > corr_threshold)]
+  File "/home/covertype/Covertype/airflow/dags/FeatureSelection.py", line 52, in <listcomp>
+    to_drop = [column for column in upper.columns if any(upper[column] > corr_threshold)]
+NameError: name 'corr_threshold' is not defined
+[2025-09-25T19:54:30.017+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=Covertype_Ingestion, task_id=data_feature_selection.feature_selection_train, run_id=manual__2025-09-25T19:46:41.756029+00:00, execution_date=20250925T194641, start_date=20250925T195429, end_date=20250925T195430
+[2025-09-25T19:54:30.043+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 515 for task data_feature_selection.feature_selection_train (name 'corr_threshold' is not defined; 159488)
+[2025-09-25T19:54:30.105+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-09-25T19:54:30.134+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T19:54:30.158+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
